@@ -1,0 +1,5 @@
+step,rows_before,rows_after,decision
+Remove exact duplicates,1133,1126,Identical rows are double entries
+Drop rows with missing quantity,1126,1123,Quantity is the key measurement
+Drop rows with quantity = 0,1123,1116,No food recovered / no weight recorded
+Drop entry where weight is a count,1116,1115,Quantity is not a weight

@@ -1,0 +1,1116 @@
+date,year,month,day,weekday,weekday_reported,hour,time_of_day,semester,dining_hall,food_group,food_group_original,food_item,storage,uses_pan,quantity,log_quantity,is_outlier,high_surplus
+2018-01-29,2018,1,29,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Protein,black beans,Fridge,1,4.2,1.6487,0,1
+2018-01-29,2018,1,29,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain,quinoa,Fridge,1,3.0,1.3863,0,0
+2018-02-05,2018,2,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,peas,Fridge,1,1.2,0.7885,0,0
+2018-02-05,2018,2,5,Monday,Tue,15,Afternoon,Spring,Catering,Vegetables,Vegetables,green beans,Unknown,1,6.1,1.9601,0,1
+2018-02-05,2018,2,5,Monday,Tue,15,Afternoon,Spring,Catering,Vegetables,Vegetables,unspecified,Unknown,1,2.7,1.3083,0,0
+2018-02-05,2018,2,5,Monday,Tue,15,Afternoon,Spring,Catering,Vegetables,Vegetables,corn,Unknown,1,2.9,1.361,0,0
+2018-02-05,2018,2,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,sausage,Fridge,1,2.0,1.0986,0,0
+2018-02-05,2018,2,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,mushrooms,Fridge,1,4.0,1.6094,0,0
+2018-02-05,2018,2,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain,mac & cheese,Fridge,1,4.8,1.7579,0,1
+2018-02-05,2018,2,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,meatballs,Fridge,1,1.8,1.0296,0,0
+2018-02-05,2018,2,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chicken,Fridge,1,4.8,1.7579,0,1
+2018-02-05,2018,2,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,cheesy carrots,Fridge,1,2.3,1.1939,0,0
+2018-02-05,2018,2,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,grilled veggies,Fridge,1,3.0,1.3863,0,0
+2018-02-05,2018,2,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,creamy cauliflower,Fridge,1,6.0,1.9459,0,1
+2018-02-05,2018,2,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,beef,Fridge,1,5.5,1.8718,0,1
+2018-02-05,2018,2,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,corn,Fridge,1,8.699999999999998,2.2721,0,1
+2018-02-05,2018,2,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Protein,Protein,hot dogs,Fridge,1,1.8,1.0296,0,0
+2018-02-05,2018,2,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,potatoes,Room Temperature,1,3.9,1.5892,0,0
+2018-02-05,2018,2,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,corn,Fridge,1,3.8,1.5686,0,0
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,corn,Fridge,1,2.9,1.361,0,0
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,green beans,Fridge,1,5.7,1.9021,0,1
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,zucchini,Fridge,1,5.7,1.9021,0,1
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,gravy,Hot Line,1,0.7,0.5306,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,pizza,Hot Line,1,0.7,0.5306,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,pizza,Hot Line,1,0.1,0.0953,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Protein,Protein,dumplings,Hot Line,1,0.1,0.0953,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Potatoes & Fries,Potato,mashed potatoes,Hot Line,1,1.5,0.9163,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,peas,Hot Line,1,1.2,0.7885,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,3.5,1.5041,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,corn on the cob,Hot Line,1,3.9,1.5892,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,green beans,Hot Line,1,1.9,1.0647,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Pasta,pasta,Hot Line,1,3.5,1.5041,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Bread,toast,Room Temperature,1,0.7,0.5306,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Rolls,rolls,Hot Line,1,1.3,0.8329,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,3.4,1.4816,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Potatoes & Fries,Fries,fries,Room Temperature,1,1.3,0.8329,0,0
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,4.5,1.7047,0,1
+2018-02-12,2018,2,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,squash and mushrooms,Hot Line,1,3.6,1.5261,0,0
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,roast beef,Fridge,1,3.7,1.5476,0,0
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,veggies,Fridge,1,4.6,1.7228,0,1
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain,rice,Fridge,1,0.9,0.6419,0,0
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,mixed vegetables,Fridge,1,4.1,1.6292,0,1
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,pork,Fridge,1,2.0,1.0986,0,0
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain,tatertots,Fridge,1,3.8,1.5686,0,0
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,turkey patties,Fridge,1,2.4,1.2238,0,0
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,baked beans,Fridge,1,2.4,1.2238,0,0
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,snap peas,Fridge,1,1.3,0.8329,0,0
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,corn,Fridge,1,3.1,1.411,0,0
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,fish,Fridge,1,1.3,0.8329,0,0
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,beans,Fridge,1,5.0,1.7918,0,1
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain,rice,Fridge,1,5.1,1.8083,0,1
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chicken taco,Fridge,1,4.7,1.7405,0,1
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,turkey and sausage,Fridge,1,1.1,0.7419,0,0
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain,baked potatoe,Fridge,1,4.1,1.6292,0,1
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,refried beans,Fridge,1,5.4,1.8563,0,1
+2018-02-12,2018,2,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,steak,Fridge,1,1.4,0.8755,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,beef sandwich,Unknown,1,2.4,1.2238,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,turkey,Fridge,1,6.1,1.9601,0,1
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,chicken sliders,Unknown,1,1.2,0.7885,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,beans,Fridge,1,5.2,1.8245,0,1
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,pork and beans,Fridge,1,1.8,1.0296,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chicken,Fridge,1,3.0,1.3863,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,beef,Unknown,1,5.5,1.8718,0,1
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chicken,Fridge,1,3.6,1.5261,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,chicken,Unknown,1,3.2,1.4351,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,pork,Fridge,1,3.5,1.5041,0,0
+2018-02-19,2018,2,19,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,2.3,1.1939,0,0
+2018-02-19,2018,2,19,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,2.6,1.2809,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,sweet potato,Fridge,1,5.0,1.7918,0,1
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,meatballs,Unknown,1,3.1,1.411,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,sausage,Fridge,1,1.3,0.8329,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,eggs,Fridge,1,4.8,1.7579,0,1
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,vegetables,Fridge,1,4.7,1.7405,0,1
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,brisket,Unknown,1,3.7,1.5476,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,potatoes,Fridge,1,3.4,1.4816,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chicken,Fridge,1,1.3,0.8329,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Catering,Grains & Bread,Grain,rice,Unknown,1,3.2,1.4351,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,broccoli,Fridge,1,3.6,1.5261,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chicken,Fridge,1,2.9,1.361,0,0
+2018-02-19,2018,2,19,Monday,Tue,14,Afternoon,Spring,Pomfret,Sauces & Soups,Gravy/Sauce,tomato sauce,Hot Line,1,1.9,1.0647,0,0
+2018-02-19,2018,2,19,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,pizza,Hot Line,1,2.4,1.2238,0,0
+2018-02-19,2018,2,19,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,veggies,Hot Line,1,4.6,1.7228,0,1
+2018-02-19,2018,2,19,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,cheese pizza,Hot Line,1,0.7,0.5306,0,0
+2018-02-19,2018,2,19,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,0.7,0.5306,0,0
+2018-02-19,2018,2,19,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.8,0.5878,0,0
+2018-02-19,2018,2,19,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,pasta,Hot Line,1,2.4,1.2238,0,0
+2018-02-19,2018,2,19,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,squash,Hot Line,1,3.6,1.5261,0,0
+2018-02-19,2018,2,19,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,corn,Hot Line,1,2.8,1.335,0,0
+2018-02-19,2018,2,19,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,eggs,Fridge,1,3.8,1.5686,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,black beans,Fridge,1,4.5,1.7047,0,1
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,carrots,Fridge,1,1.9,1.0647,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,corn,Fridge,1,5.5,1.8718,0,1
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Fruit,Fruit,plantains,Fridge,1,4.8,1.7579,0,1
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,eggs,Fridge,1,2.2,1.1632,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,zucchini,Fridge,1,2.6,1.2809,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain,biscuits,Fridge,1,2.7,1.3083,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,sautã©ed mushrooms,Fridge,1,4.0,1.6094,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,chicken,Unknown,1,3.0,1.3863,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,sausage,Fridge,1,4.1,1.6292,0,1
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,kale and mushrooms,Fridge,1,6.9,2.0669,0,1
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,broccoli,Fridge,1,3.3,1.4586,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Catering,Vegetables,Vegetables,sweet potato,Unknown,1,4.11,1.6312,0,1
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain,brown rice lentils,Fridge,1,6.2,1.9741,0,1
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,kale,Fridge,1,2.2,1.1632,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,buttered parsnips,Fridge,1,5.6,1.8871,0,1
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,peas,Fridge,1,1.7,0.9933,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chicken taco,Fridge,1,4.0,1.6094,0,0
+2018-02-26,2018,2,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain,beans,Hot Line,1,2.3,1.1939,0,0
+2018-02-26,2018,2,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,fries,Hot Line,1,1.8,1.0296,0,0
+2018-02-26,2018,2,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,corn,Hot Line,1,1.3,0.8329,0,0
+2018-02-26,2018,2,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.8,0.5878,0,0
+2018-02-26,2018,2,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,1.2,0.7885,0,0
+2018-02-26,2018,2,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,sweet potato,Hot Line,1,3.7,1.5476,0,0
+2018-02-26,2018,2,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,pasta,Hot Line,1,3.8,1.5686,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain,mac & cheese,Fridge,1,5.1,1.8083,0,1
+2018-02-26,2018,2,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,all pizza,Hot Line,1,2.3,1.1939,0,0
+2018-02-26,2018,2,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,pulled pork,Hot Line,1,1.3,0.8329,0,0
+2018-02-26,2018,2,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Sauces & Soups,Gravy/Sauce,tomato sauce,Hot Line,1,3.7,1.5476,0,0
+2018-02-26,2018,2,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain,beans,Hot Line,1,3.9,1.5892,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,beans and pork,Fridge,1,2.5,1.2528,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Miscellaneous,Miscellaneous,gravy,Fridge,1,7.9,2.1861,0,1
+2018-02-26,2018,2,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,sweet potato,Hot Line,1,2.2,1.1632,0,0
+2018-02-26,2018,2,26,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,roasted root veggies,Fridge,1,5.5,1.8718,0,1
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain,mac & cheese,Fridge,1,3.5,1.5041,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,mushrooms,Fridge,1,3.8,1.5686,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,general tso chicken,Fridge,1,6.0,1.9459,0,1
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,corn,Fridge,1,3.4,1.4816,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,chicken,Unknown,1,3.6,1.5261,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,eggplant,Fridge,1,1.8,1.0296,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,okra,Fridge,1,3.1,1.411,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,chicken,Unknown,1,4.0,1.6094,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Catering,Sauces & Soups,Gravy/Sauce,gravy,Unknown,1,3.2,1.4351,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Catering,Grains & Bread,Grain,tortellini,Unknown,1,4.6,1.7228,0,1
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,meatballs,Unknown,1,4.1,1.6292,0,1
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain,lasagna,Fridge,1,3.8,1.5686,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,snap peas,Fridge,1,5.2,1.8245,0,1
+2018-03-05,2018,3,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,pasta,Hot Line,1,3.4,1.4816,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,fried chicken,Fridge,1,3.6,1.5261,0,0
+2018-03-05,2018,3,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Sauces & Soups,Gravy/Sauce,pasta sauce,Hot Line,1,1.1,0.7419,0,0
+2018-03-05,2018,3,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,pizza,Hot Line,1,1.9,1.0647,0,0
+2018-03-05,2018,3,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,pizza,Hot Line,1,0.9,0.6419,0,0
+2018-03-05,2018,3,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,1.6,0.9555,0,0
+2018-03-05,2018,3,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,mixed vegetables,Hot Line,1,1.9,1.0647,0,0
+2018-03-05,2018,3,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,0.6,0.47,0,0
+2018-03-05,2018,3,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,dumplings,Hot Line,1,1.8,1.0296,0,0
+2018-03-05,2018,3,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,0.1,0.0953,0,0
+2018-03-05,2018,3,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.1,0.0953,0,0
+2018-03-05,2018,3,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,5.6,1.8871,0,1
+2018-03-05,2018,3,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,rolls,Hot Line,1,1.3,0.8329,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,chicken,Unknown,1,2.7,1.3083,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,eggs,Fridge,1,2.5,1.2528,0,0
+2018-03-05,2018,3,5,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,snap peas,Hot Line,1,0.9,0.6419,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,mashed parsnips,Fridge,1,3.4,1.4816,0,0
+2018-03-05,2018,3,5,Monday,Tue,15,Afternoon,Spring,Catering,Grains & Bread,Grain,bread,Unknown,1,1.1,0.7419,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,fried jalepeã±os,Hot Line,1,1.2,0.7885,0,0
+2018-03-12,2018,3,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,carrots,Fridge,1,3.3,1.4586,0,0
+2018-03-12,2018,3,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,scrambled eggs,Fridge,1,4.4,1.6864,0,1
+2018-03-12,2018,3,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,broccoli,Fridge,1,3.4,1.4816,0,0
+2018-03-12,2018,3,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,roasted veggies,Fridge,1,4.5,1.7047,0,1
+2018-03-12,2018,3,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,mushrooms,Fridge,1,5.6,1.8871,0,1
+2018-03-12,2018,3,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,collard greens,Fridge,1,5.2,1.8245,0,1
+2018-03-12,2018,3,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,zucchini,Fridge,1,3.3,1.4586,0,0
+2018-03-12,2018,3,12,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,beans,Fridge,1,6.8,2.0541,0,1
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain,baked beans,Hot Line,1,3.1,1.411,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Pizza,cheese pizza,Hot Line,1,1.2,0.7885,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,fries,Hot Line,1,0.6,0.47,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.8,0.5878,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,pizza,Hot Line,1,2.9,1.361,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,rolls,Hot Line,1,0.1,0.0953,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,beef and mushroom,Hot Line,1,3.5,1.5041,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,quesadilla,Hot Line,1,1.7,0.9933,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,fried okra,Hot Line,1,1.2,0.7885,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,0.9,0.6419,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,pasta,Hot Line,1,1.1,0.7419,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,0.1,0.0953,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,1.5,0.9163,0,0
+2018-03-12,2018,3,12,Monday,Tue,8,Morning,Spring,Union,Bakery & Desserts,Au Bon Pain/Pastry or bakery goods,unspecified,Room Temperature,1,0.3,0.2624,0,0
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain,beans,Hot Line,1,5.9,1.9315,0,1
+2018-03-12,2018,3,12,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,3.0,1.3863,0,0
+2018-03-19,2018,3,19,Monday,Tue,16,Afternoon,Spring,Union,Bakery & Desserts,Au Bon Pain/Pastry or bakery goods,unspecified,Room Temperature,1,21.0,3.091,1,1
+2018-03-19,2018,3,19,Monday,Tue,16,Afternoon,Spring,Union,Pre-Packaged,Au Bon Pain/Sandwiches,unspecified,Fridge,1,6.0,1.9459,0,1
+2018-03-26,2018,3,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Potatoes & Fries,Fries,curly fries,Hot Line,1,1.2,0.7885,0,0
+2018-03-26,2018,3,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Sauces & Soups,Gravy/Sauce,queso dip,Hot Line,1,1.6,0.9555,0,0
+2018-03-26,2018,3,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,3.3,1.4586,0,0
+2018-03-26,2018,3,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,refried beans,Hot Line,1,3.4,1.4816,0,0
+2018-03-26,2018,3,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,3.6,1.5261,0,0
+2018-03-26,2018,3,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,corn,Hot Line,1,2.2,1.1632,0,0
+2018-03-26,2018,3,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,potato chips,Room Temperature,1,0.6,0.47,0,0
+2018-03-26,2018,3,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Pizza,all pizza,Hot Line,1,2.4,1.2238,0,0
+2018-03-26,2018,3,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Pre-Packaged,Sandwich/Biscuits,grilled cheese,Hot Line,1,1.5,0.9163,0,0
+2018-03-26,2018,3,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,tortilla chips,Room Temperature,1,0.1,0.0953,0,0
+2018-03-26,2018,3,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,cauliflower,Hot Line,1,1.8,1.0296,0,0
+2018-03-26,2018,3,26,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.6,0.47,0,0
+2018-04-02,2018,4,2,Monday,Tue,15,Afternoon,Spring,Catering,Grains & Bread,Grain,mac and cheese,Unknown,1,5.7,1.9021,0,1
+2018-04-02,2018,4,2,Monday,Tue,15,Afternoon,Spring,Catering,Grains & Bread,Grain,mac and cheese,Unknown,1,5.0,1.7918,0,1
+2018-04-02,2018,4,2,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,beans,Unknown,1,2.5,1.2528,0,0
+2018-04-02,2018,4,2,Monday,Tue,15,Afternoon,Spring,Catering,Vegetables,Vegetables,mixed veggies,Unknown,1,5.7,1.9021,0,1
+2018-04-02,2018,4,2,Monday,Tue,15,Afternoon,Spring,Catering,Grains & Bread,Grain,rice,Unknown,1,4.1,1.6292,0,1
+2018-04-02,2018,4,2,Monday,Tue,9,Morning,Spring,Union,Pre-Packaged,Au Bon Pain/Fruit cups,unspecified,Fridge,1,0.4,0.3365,0,0
+2018-04-09,2018,4,9,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,1.7,0.9933,0,0
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,zucchini,Fridge,1,5.4,1.8563,0,1
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,mixed vegetables,Fridge,1,3.6,1.5261,0,0
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,turkey links,Fridge,1,2.0,1.0986,0,0
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chickpeas,Fridge,1,5.9,1.9315,0,1
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Fulbright,Miscellaneous,Miscellaneous,mac & cheese,Fridge,1,3.5,1.5041,0,0
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chicken taco,Fridge,1,4.1,1.6292,0,1
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,sausage,Fridge,1,2.6,1.2809,0,0
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,mushrooms,Fridge,1,4.4,1.6864,0,1
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,cauliflower,Fridge,1,1.9,1.0647,0,0
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,corn,Fridge,1,2.9,1.361,0,0
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,asparagus,Fridge,1,1.6,0.9555,0,0
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Catering,Miscellaneous,Miscellaneous,green bean casserole,Unknown,1,3.5,1.5041,0,0
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,chicken,Unknown,1,3.5,1.5041,0,0
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Catering,Miscellaneous,Miscellaneous,green bean casserole,Unknown,1,3.2,1.4351,0,0
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Catering,Vegetables,Vegetables,mixed veggies,Unknown,1,2.9,1.361,0,0
+2018-04-09,2018,4,9,Monday,Tue,15,Afternoon,Spring,Catering,Grains & Bread,Grain,rice,Unknown,1,5.3,1.8405,0,1
+2018-04-09,2018,4,9,Monday,Tue,14,Afternoon,Spring,Pomfret,Sauces & Soups,Gravy/Sauce,gravy,Hot Line,1,3.9,1.5892,0,0
+2018-04-09,2018,4,9,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,rolls,Hot Line,1,0.9,0.6419,0,0
+2018-04-09,2018,4,9,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,noodles,Hot Line,1,1.8,1.0296,0,0
+2018-04-09,2018,4,9,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,egg rolls,Hot Line,1,1.8,1.0296,0,0
+2018-04-09,2018,4,9,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,mixed vegetables,Hot Line,1,2.4,1.2238,0,0
+2018-04-09,2018,4,9,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,2.2,1.1632,0,0
+2018-04-09,2018,4,9,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.1,0.0953,0,0
+2018-04-09,2018,4,9,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,2.5,1.2528,0,0
+2018-04-09,2018,4,9,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain,fried rice,Hot Line,1,2.9,1.361,0,0
+2018-04-09,2018,4,9,Monday,Tue,8,Morning,Spring,Union,Pre-Packaged,Au Bon Pain/Yogurt cups,unspecified,Room Temperature,1,0.7,0.5306,0,0
+2018-04-09,2018,4,9,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,chicken and veggies,Hot Line,1,2.0,1.0986,0,0
+2018-04-16,2018,4,16,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.9,0.6419,0,0
+2018-04-16,2018,4,16,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,squash,Hot Line,1,3.1,1.411,0,0
+2018-04-16,2018,4,16,Monday,Tue,14,Afternoon,Spring,Pomfret,Pre-Packaged,Sandwich/Biscuits,rolls,Hot Line,1,0.1,0.0953,0,0
+2018-04-16,2018,4,16,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,pasta,Hot Line,1,1.1,0.7419,0,0
+2018-04-16,2018,4,16,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,fries,Hot Line,1,0.6,0.47,0,0
+2018-04-16,2018,4,16,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,pasta,Hot Line,1,1.6,0.9555,0,0
+2018-04-16,2018,4,16,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,veggie stir fry,Fridge,1,4.2,1.6487,0,1
+2018-04-16,2018,4,16,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chipotle bbq chicken,Fridge,1,3.9,1.5892,0,0
+2018-04-16,2018,4,16,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,2.0,1.0986,0,0
+2018-04-16,2018,4,16,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,mashed parsnips,Fridge,1,6.0,1.9459,0,1
+2018-04-16,2018,4,16,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,corn,Fridge,1,4.0,1.6094,0,0
+2018-04-16,2018,4,16,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,mashed potatoes,Fridge,1,3.0,1.3863,0,0
+2018-04-16,2018,4,16,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,sausage,Fridge,1,0.7,0.5306,0,0
+2018-04-16,2018,4,16,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,sweet potato,Fridge,1,5.8,1.9169,0,1
+2018-04-16,2018,4,16,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,2.3,1.1939,0,0
+2018-04-16,2018,4,16,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,1.2,0.7885,0,0
+2018-04-16,2018,4,16,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,corn dogs,Hot Line,1,1.8,1.0296,0,0
+2018-04-16,2018,4,16,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Pizza,all pizza,Hot Line,1,1.1,0.7419,0,0
+2018-04-16,2018,4,16,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,corn,Hot Line,1,2.3,1.1939,0,0
+2018-04-16,2018,4,16,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,4.0,1.6094,0,0
+2018-04-23,2018,4,23,Monday,Tue,15,Afternoon,Spring,Catering,Grains & Bread,Grain,rice,Unknown,1,5.3,1.8405,0,1
+2018-04-23,2018,4,23,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,beef,Unknown,1,2.8,1.335,0,0
+2018-04-23,2018,4,23,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,beef,Unknown,1,4.3,1.6677,0,1
+2018-04-23,2018,4,23,Monday,Tue,15,Afternoon,Spring,Catering,Grains & Bread,Grain,beef,Unknown,1,4.2,1.6487,0,1
+2018-04-23,2018,4,23,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,beef,Unknown,1,4.2,1.6487,0,1
+2018-04-23,2018,4,23,Monday,Tue,15,Afternoon,Spring,Catering,Grains & Bread,Grain,rice,Unknown,1,3.8,1.5686,0,0
+2018-04-23,2018,4,23,Monday,Tue,15,Afternoon,Spring,Catering,Grains & Bread,Grain,rice,Unknown,1,4.0,1.6094,0,0
+2018-04-23,2018,4,23,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,chicken,Unknown,1,2.3,1.1939,0,0
+2018-04-23,2018,4,23,Monday,Tue,15,Afternoon,Spring,Catering,Protein,Protein,fried rice,Unknown,1,2.3,1.1939,0,0
+2018-04-23,2018,4,23,Monday,Sat,14,Afternoon,Spring,Pomfret,Miscellaneous,Pizza,pizza,Hot Line,1,2.0,1.0986,0,0
+2018-04-30,2018,4,30,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,potatoes,Hot Line,1,0.8,0.5878,0,0
+2018-04-30,2018,4,30,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,0.7,0.5306,0,0
+2018-04-30,2018,4,30,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Pizza,all pizza,Hot Line,1,1.8,1.0296,0,0
+2018-04-30,2018,4,30,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.6,0.47,0,0
+2018-04-30,2018,4,30,Monday,Tue,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,2.8,1.335,0,0
+2018-04-30,2018,4,30,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,beans,Hot Line,1,3.4,1.4816,0,0
+2018-04-30,2018,4,30,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,1.4,0.8755,0,0
+2018-04-30,2018,4,30,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,corn,Fridge,1,1.5,0.9163,0,0
+2018-04-30,2018,4,30,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chicken,Fridge,1,2.5,1.2528,0,0
+2018-04-30,2018,4,30,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,beans,Fridge,1,4.0,1.6094,0,0
+2018-04-30,2018,4,30,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,sweet potato,Fridge,1,3.7,1.5476,0,0
+2018-04-30,2018,4,30,Monday,Tue,14,Afternoon,Spring,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,0.6,0.47,0,0
+2018-04-30,2018,4,30,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,rolls,Hot Line,1,0.1,0.0953,0,0
+2018-04-30,2018,4,30,Monday,Tue,16,Afternoon,Spring,Pomfret,Vegetables,Vegetables,potatoes,Fridge,1,2.6,1.2809,0,0
+2018-04-30,2018,4,30,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,french fries,Hot Line,1,2.2,1.1632,0,0
+2018-04-30,2018,4,30,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,carrots,Fridge,1,2.6,1.2809,0,0
+2018-04-30,2018,4,30,Monday,Tue,16,Afternoon,Spring,Pomfret,Vegetables,Vegetables,grilled zucchini and squash,Fridge,1,3.4,1.4816,0,0
+2018-04-30,2018,4,30,Monday,Tue,14,Afternoon,Spring,Pomfret,Miscellaneous,Miscellaneous,corn dogs,Hot Line,1,0.8,0.5878,0,0
+2018-04-30,2018,4,30,Monday,Tue,16,Afternoon,Spring,Pomfret,Protein,Protein,beans,Fridge,1,3.4,1.4816,0,0
+2018-06-11,2018,6,11,Monday,Tue,14,Afternoon,Summer,Brough,Grains & Bread,Carbohydrate,egg roll,Fridge,1,1.7,0.9933,0,0
+2018-06-11,2018,6,11,Monday,Tue,14,Afternoon,Summer,Brough,Protein,Protein,pork,Fridge,1,3.5,1.5041,0,0
+2018-06-11,2018,6,11,Monday,Tue,14,Afternoon,Summer,Fulbright,Vegetables,Vegetables,veggie mix,Fridge,1,2.0,1.0986,0,0
+2018-06-11,2018,6,11,Monday,Tue,14,Afternoon,Summer,Fulbright,Sauces & Soups,Gravy/Sauce,gravy,Fridge,1,3.9,1.5892,0,0
+2018-06-11,2018,6,11,Monday,Tue,14,Afternoon,Summer,Fulbright,Protein,Protein,eggs,Fridge,1,4.4,1.6864,0,1
+2018-06-11,2018,6,11,Monday,Tue,14,Afternoon,Summer,Fulbright,Sauces & Soups,Soup,veggie chili,Fridge,1,3.6,1.5261,0,0
+2018-06-11,2018,6,11,Monday,Tue,14,Afternoon,Summer,Fulbright,Protein,Protein,sausage,Fridge,1,2.8,1.335,0,0
+2018-06-11,2018,6,11,Monday,Tue,14,Afternoon,Summer,Fulbright,Protein,Protein,baked potatoes,Fridge,1,4.7,1.7405,0,1
+2018-06-11,2018,6,11,Monday,Tue,14,Afternoon,Summer,Fulbright,Protein,Protein,chicken,Fridge,1,4.5,1.7047,0,1
+2018-06-11,2018,6,11,Monday,Tue,14,Afternoon,Summer,Brough,Vegetables,Veggies,corn on the cob,Fridge,1,2.9,1.361,0,0
+2018-06-17,2018,6,17,Sunday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,carrots,Fridge,1,3.7,1.5476,0,0
+2018-06-17,2018,6,17,Sunday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,sausage,Fridge,1,2.7,1.3083,0,0
+2018-06-17,2018,6,17,Sunday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,pork,Fridge,1,4.9,1.775,0,1
+2018-06-17,2018,6,17,Sunday,Tue,13,Afternoon,Summer,Fulbright,Pre-Packaged,Sandwich/Biscuits,biscuits,Fridge,1,2.2,1.1632,0,0
+2018-06-17,2018,6,17,Sunday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,potatoes,Fridge,1,3.1,1.411,0,0
+2018-06-17,2018,6,17,Sunday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,eggs,Fridge,1,5.0,1.7918,0,1
+2018-06-18,2018,6,18,Monday,Tue,14,Afternoon,Summer,Fulbright,Grains & Bread,Grain,bread,Fridge,1,0.8,0.5878,0,0
+2018-06-18,2018,6,18,Monday,Tue,14,Afternoon,Summer,Fulbright,Protein,Protein,beef,Fridge,1,0.8,0.5878,0,0
+2018-06-18,2018,6,18,Monday,Tue,14,Afternoon,Summer,Fulbright,Protein,Protein,pork,Hot Line,1,2.2,1.1632,0,0
+2018-06-18,2018,6,18,Monday,Tue,14,Afternoon,Summer,Fulbright,Miscellaneous,Miscellaneous,noodles,Hot Line,1,1.8,1.0296,0,0
+2018-06-18,2018,6,18,Monday,Tue,14,Afternoon,Summer,Fulbright,Protein,Protein,chicken,Hot Line,1,2.4,1.2238,0,0
+2018-06-18,2018,6,18,Monday,Tue,14,Afternoon,Summer,Fulbright,Grains & Bread,Grain,rice,Hot Line,1,4.8,1.7579,0,1
+2018-06-18,2018,6,18,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,chicken chunks,Hot Line,1,1.8,1.0296,0,0
+2018-06-18,2018,6,18,Monday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,brown rice,Hot Line,1,4.9,1.775,0,1
+2018-06-18,2018,6,18,Monday,Tue,13,Afternoon,Summer,Fulbright,Miscellaneous,Miscellaneous,potatoes,Fridge,1,1.9,1.0647,0,0
+2018-06-18,2018,6,18,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,sausage,Fridge,1,2.6,1.2809,0,0
+2018-06-24,2018,6,24,Sunday,Tue,14,Afternoon,Summer,Fulbright,Protein,Protein,sausage,Hot Line,1,2.4,1.2238,0,0
+2018-06-24,2018,6,24,Sunday,Tue,14,Afternoon,Summer,Fulbright,Vegetables,Vegetables,potatoes,Hot Line,1,5.1,1.8083,0,1
+2018-06-24,2018,6,24,Sunday,Tue,14,Afternoon,Summer,Fulbright,Protein,Protein,sausage,Hot Line,1,3.1,1.411,0,0
+2018-06-25,2018,6,25,Monday,Tue,14,Afternoon,Summer,Fulbright,Vegetables,Vegetables,eggplant,Fridge,1,3.3,1.4586,0,0
+2018-06-25,2018,6,25,Monday,Tue,14,Afternoon,Summer,Fulbright,Protein,Protein,chicken,Hot Line,1,3.7,1.5476,0,0
+2018-06-25,2018,6,25,Monday,Tue,14,Afternoon,Summer,Fulbright,Vegetables,Vegetables,carrots,Hot Line,1,1.2,0.7885,0,0
+2018-06-25,2018,6,25,Monday,Tue,14,Afternoon,Summer,Fulbright,Vegetables,Vegetables,mashed potato,Hot Line,1,4.9,1.775,0,1
+2018-06-25,2018,6,25,Monday,Tue,14,Afternoon,Summer,Fulbright,Protein,Protein,beef stew,Hot Line,1,8.5,2.2513,0,1
+2018-06-25,2018,6,25,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,corn,Hot Line,1,2.5,1.2528,0,0
+2018-06-25,2018,6,25,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,zucchini,Hot Line,1,2.7,1.3083,0,0
+2018-06-25,2018,6,25,Monday,Tue,13,Afternoon,Summer,Fulbright,Miscellaneous,Miscellaneous,mac & cheese,Hot Line,1,2.3,1.1939,0,0
+2018-06-25,2018,6,25,Monday,Tue,14,Afternoon,Summer,Fulbright,Vegetables,Vegetables,broccoli,Room Temperature,1,2.4,1.2238,0,0
+2018-07-01,2018,7,1,Sunday,Tue,14,Afternoon,Summer,Fulbright,Protein,Protein,eggs,Hot Line,1,3.5,1.5041,0,0
+2018-07-01,2018,7,1,Sunday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,potatoes,Hot Line,1,2.6,1.2809,0,0
+2018-07-01,2018,7,1,Sunday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,sausage,Hot Line,1,1.7,0.9933,0,0
+2018-07-01,2018,7,1,Sunday,Tue,13,Afternoon,Summer,Fulbright,Miscellaneous,Miscellaneous,egg rolls,Hot Line,1,1.5,0.9163,0,0
+2018-07-02,2018,7,2,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,beans,Hot Line,1,3.4,1.4816,0,0
+2018-07-02,2018,7,2,Monday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,rice,Hot Line,1,3.5,1.5041,0,0
+2018-07-02,2018,7,2,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,sausage,Hot Line,1,2.7,1.3083,0,0
+2018-07-02,2018,7,2,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,sausage,Hot Line,1,2.8,1.335,0,0
+2018-07-02,2018,7,2,Monday,Tue,14,Afternoon,Summer,Fulbright,Vegetables,Vegetables,corn,Hot Line,1,4.6,1.7228,0,1
+2018-07-02,2018,7,2,Monday,Tue,14,Afternoon,Summer,Fulbright,Vegetables,Vegetables,potatoes,Hot Line,1,4.9,1.775,0,1
+2018-07-02,2018,7,2,Monday,Wed,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,pasta,Hot Line,1,6.9,2.0669,0,1
+2018-07-02,2018,7,2,Monday,Wed,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,lasagna,Hot Line,1,3.6,1.5261,0,0
+2018-07-02,2018,7,2,Monday,Wed,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,corn,Fridge,1,3.8,1.5686,0,0
+2018-07-02,2018,7,2,Monday,Wed,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,pasta,Fridge,1,6.0,1.9459,0,1
+2018-07-02,2018,7,2,Monday,Wed,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,carrots,Fridge,1,5.1,1.8083,0,1
+2018-07-02,2018,7,2,Monday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,tortillas,Fridge,1,0.7,0.5306,0,0
+2018-07-02,2018,7,2,Monday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,rice,Hot Line,1,3.9,1.5892,0,0
+2018-07-08,2018,7,8,Sunday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,sausage,Fridge,1,3.4,1.4816,0,0
+2018-07-08,2018,7,8,Sunday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,potatoes,Fridge,1,2.8,1.335,0,0
+2018-07-08,2018,7,8,Sunday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,chicken,Fridge,1,3.7,1.5476,0,0
+2018-07-08,2018,7,8,Sunday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,biscuits,Fridge,1,1.6,0.9555,0,0
+2018-07-09,2018,7,9,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,corn,Hot Line,1,4.6,1.7228,0,1
+2018-07-09,2018,7,9,Monday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,rice,Hot Line,1,2.8,1.335,0,0
+2018-07-09,2018,7,9,Monday,Tue,13,Afternoon,Summer,Fulbright,Miscellaneous,Miscellaneous,stir fry,Hot Line,1,4.1,1.6292,0,1
+2018-07-09,2018,7,9,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,burger,Hot Line,1,1.3,0.8329,0,0
+2018-07-09,2018,7,9,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,potatoes,Hot Line,1,1.4,0.8755,0,0
+2018-07-09,2018,7,9,Monday,Wed,13,Afternoon,Summer,Fulbright,Protein,Protein,chicken,Fridge,1,3.8,1.5686,0,0
+2018-07-09,2018,7,9,Monday,Wed,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,veggie mix,Fridge,1,14.7,2.7537,1,1
+2018-07-09,2018,7,9,Monday,Wed,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,broccoli,Fridge,1,7.3,2.1163,0,1
+2018-07-09,2018,7,9,Monday,Wed,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,rice,Fridge,1,4.9,1.775,0,1
+2018-07-09,2018,7,9,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,green beans,Hot Line,1,2.3,1.1939,0,0
+2018-07-09,2018,7,9,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,sausage,Fridge,1,3.6,1.5261,0,0
+2018-07-09,2018,7,9,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,chicken,Hot Line,1,1.8,1.0296,0,0
+2018-07-22,2018,7,22,Sunday,Tue,14,Afternoon,Summer,Fulbright,Protein,Protein,eggs,Fridge,1,2.0,1.0986,0,0
+2018-07-23,2018,7,23,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,potatoes,Fridge,1,2.5,1.2528,0,0
+2018-07-23,2018,7,23,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,corn,Hot Line,1,4.8,1.7579,0,1
+2018-07-23,2018,7,23,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,potatoes,Hot Line,1,1.6,0.9555,0,0
+2018-07-23,2018,7,23,Monday,Tue,13,Afternoon,Summer,Fulbright,Miscellaneous,Miscellaneous,egg rolls,Hot Line,1,2.5,1.2528,0,0
+2018-07-23,2018,7,23,Monday,Tue,14,Afternoon,Summer,Fulbright,Grains & Bread,Grain,biscuits,Fridge,1,1.9,1.0647,0,0
+2018-07-23,2018,7,23,Monday,Wed,13,Afternoon,Summer,Fulbright,Protein,Protein,turkey,Fridge,1,3.0,1.3863,0,0
+2018-07-23,2018,7,23,Monday,Wed,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,rice,Fridge,1,1.9,1.0647,0,0
+2018-07-29,2018,7,29,Sunday,Tue,13,Afternoon,Summer,Fulbright,Miscellaneous,Miscellaneous,pork egg rolls,Fridge,1,0.7,0.5306,0,0
+2018-07-29,2018,7,29,Sunday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,biscuits,Fridge,1,0.7,0.5306,0,0
+2018-07-29,2018,7,29,Sunday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,eggs,Fridge,1,3.3,1.4586,0,0
+2018-07-29,2018,7,29,Sunday,Wed,13,Afternoon,Summer,Fulbright,Protein,Protein,meatloaf,Fridge,1,3.8,1.5686,0,0
+2018-07-29,2018,7,29,Sunday,Wed,13,Afternoon,Summer,Fulbright,Protein,Protein,pork,Fridge,1,2.2,1.1632,0,0
+2018-07-29,2018,7,29,Sunday,Wed,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,mexican rice,Fridge,1,3.8,1.5686,0,0
+2018-07-29,2018,7,29,Sunday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,veggie mix,Fridge,1,4.0,1.6094,0,0
+2018-07-29,2018,7,29,Sunday,Wed,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,roasted carrots,Fridge,1,4.7,1.7405,0,1
+2018-07-29,2018,7,29,Sunday,Wed,13,Afternoon,Summer,Fulbright,Protein,Protein,refried beans,Fridge,1,6.9,2.0669,0,1
+2018-07-29,2018,7,29,Sunday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,chicken,Fridge,1,2.3,1.1939,0,0
+2018-07-29,2018,7,29,Sunday,Wed,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,tortillas,Fridge,1,1.2,0.7885,0,0
+2018-07-29,2018,7,29,Sunday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,rice,Fridge,1,3.9,1.5892,0,0
+2018-07-29,2018,7,29,Sunday,Wed,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,mashed potato,Fridge,1,3.9,1.5892,0,0
+2018-07-30,2018,7,30,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,eggs,Fridge,1,3.7,1.5476,0,0
+2018-07-30,2018,7,30,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,potatoes,Fridge,1,2.6,1.2809,0,0
+2018-07-30,2018,7,30,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,carrots,Hot Line,1,1.9,1.0647,0,0
+2018-07-30,2018,7,30,Monday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,rice,Hot Line,1,2.5,1.2528,0,0
+2018-07-30,2018,7,30,Monday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain,tortillas,Fridge,1,0.9,0.6419,0,0
+2018-07-30,2018,7,30,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,chicken,Hot Line,1,1.4,0.8755,0,0
+2018-07-30,2018,7,30,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,corn,Fridge,1,1.9,1.0647,0,0
+2018-07-30,2018,7,30,Monday,Tue,13,Afternoon,Summer,Fulbright,Miscellaneous,Miscellaneous,ab patties + mixed veggies,Fridge,1,3.4,1.4816,0,0
+2018-07-30,2018,7,30,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,potatoes,Fridge,1,2.4,1.2238,0,0
+2018-07-30,2018,7,30,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,eggs,Fridge,1,3.5,1.5041,0,0
+2018-07-30,2018,7,30,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,chicken,Hot Line,1,3.1,1.411,0,0
+2018-09-03,2018,9,3,Monday,Thu,14,Afternoon,Fall,Pomfret,Protein,Protein,beef,Hot Line,1,5.6,1.8871,0,1
+2018-09-03,2018,9,3,Monday,Thu,14,Afternoon,Fall,Pomfret,Protein,Protein,beef,Hot Line,1,5.1,1.8083,0,1
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Pizza,pizza,Hot Line,1,2.7,1.3083,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,chicken and veggies,Hot Line,1,2.7,1.3083,0,0
+2018-09-10,2018,9,10,Monday,Tue,15,Afternoon,Fall,Brough,Vegetables,Veggies,mixed veggies,Freezer,1,9.0,2.3026,0,1
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Potatoes & Fries,Potato,potatoe wedges,Hot Line,1,3.7,1.5476,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,1.7,0.9933,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,corn,Hot Line,1,1.2,0.7885,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,snap peas,Hot Line,1,0.8,0.5878,0,0
+2018-09-10,2018,9,10,Monday,Thu,14,Afternoon,Fall,Brough,Vegetables,Veggies,mixed veggies,Fridge,1,120.8,4.8024,1,1
+2018-09-10,2018,9,10,Monday,Wed,14,Afternoon,Fall,Pomfret,Protein,Protein,pork chops,Fridge,1,2.9,1.361,0,0
+2018-09-10,2018,9,10,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,chicken,Fridge,1,3.3,1.4586,0,0
+2018-09-10,2018,9,10,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,potato,Fridge,1,4.1,1.6292,0,1
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Brough,Vegetables,Veggies,potatoes,Fridge,1,4.1,1.6292,0,1
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,egg rolls,Hot Line,1,1.2,0.7885,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,2.4,1.2238,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,beef,Hot Line,1,2.4,1.2238,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,chicken and veggies,Hot Line,1,6.0,1.9459,0,1
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Potatoes & Fries,Potato,curly fries,Hot Line,1,0.8,0.5878,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,beets,Hot Line,1,0.6,0.47,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,chicken and veggies,Hot Line,1,4.6,1.7228,0,1
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,squash,Hot Line,1,3.8,1.5686,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,2.8,1.335,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Potatoes & Fries,Potato,potatoes,Hot Line,1,3.4,1.4816,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,biscuits,Hot Line,1,0.6,0.47,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,muffin,Hot Line,1,1.8,1.0296,0,0
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,chicken,Hot Line,1,4.1,1.6292,0,1
+2018-09-10,2018,9,10,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,beef,Hot Line,1,5.5,1.8718,0,1
+2018-09-16,2018,9,16,Sunday,Tue,15,Afternoon,Fall,Brough,Grains & Bread,Grain,rice,Freezer,1,2.5,1.2528,0,0
+2018-09-16,2018,9,16,Sunday,Tue,15,Afternoon,Fall,Brough,Protein,Protein,pork,Freezer,1,8.0,2.1972,0,1
+2018-09-16,2018,9,16,Sunday,Tue,15,Afternoon,Fall,Brough,Vegetables,Veggies,beans,Freezer,1,5.5,1.8718,0,1
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Pizza,all pizza,Hot Line,1,2.5,1.2528,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,spinach,Hot Line,1,2.4,1.2238,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,bolognese sauce,Hot Line,1,4.0,1.6094,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,curly fries,Hot Line,1,1.9,1.0647,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,tomato sauce,Hot Line,1,3.3,1.4586,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Corndogs,corn dogs,Hot Line,1,1.7,0.9933,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,cheesy potatoes,Hot Line,1,6.6,2.0281,0,1
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain,rice,Fridge,1,3.3,1.4586,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,potatoes,Fridge,1,1.8,1.0296,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,squash,Fridge,1,2.5,1.2528,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,beef,Fridge,1,3.3,1.4586,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrots and celery,Hot Line,1,1.2,0.7885,0,0
+2018-09-17,2018,9,17,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,beef,Fridge,1,5.0,1.7918,0,1
+2018-09-17,2018,9,17,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,beans,Fridge,1,8.199999999999998,2.2192,0,1
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,white gravy,Hot Line,1,4.2,1.6487,0,1
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,green beans,Hot Line,1,0.8,0.5878,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain,rice,Fridge,1,1.9,1.0647,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,beans,Hot Line,1,2.8,1.335,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,pasta with marinara sauce,Hot Line,1,2.0,1.0986,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,califlower and veggies,Hot Line,1,3.3,1.4586,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rolls,Hot Line,1,1.3,0.8329,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,potatoe wedges,Hot Line,1,4.8,1.7579,0,1
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,egg muffins,Fridge,1,1.5,0.9163,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,cheesy potatoes,Hot Line,1,9.0,2.3026,0,1
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,bread muffins,Room Temperature,1,2.3,1.1939,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,spicy chicken,Hot Line,1,2.9,1.361,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,potatoes,Hot Line,1,3.4,1.4816,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrots and celery,Hot Line,1,1.7,0.9933,0,0
+2018-09-17,2018,9,17,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,1.6,0.9555,0,0
+2018-09-23,2018,9,23,Sunday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,red potatoes,Fridge,1,4.0,1.6094,0,0
+2018-09-23,2018,9,23,Sunday,Mon,14,Afternoon,Fall,Union,Pre-Packaged,Au Bon Pain/Entree salads,unspecified,Fridge,1,1.0,0.6931,0,0
+2018-09-23,2018,9,23,Sunday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,roasted carrots,Fridge,1,7.0,2.0794,0,1
+2018-09-23,2018,9,23,Sunday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,rice,Fridge,1,6.0,1.9459,0,1
+2018-09-23,2018,9,23,Sunday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,scrambled eggs,Fridge,1,12.0,2.5649,1,1
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,snap peas,Hot Line,1,2.3,1.1939,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,1.7,0.9933,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Pizza,pizza,Hot Line,1,2.3,1.1939,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Potatoes & Fries,Potato,french fries,Hot Line,1,2.3,1.1939,0,0
+2018-09-24,2018,9,24,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,chicken,Hot Line,1,14.2,2.7213,1,1
+2018-09-24,2018,9,24,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,sweet potato,Hot Line,1,5.8,1.9169,0,1
+2018-09-24,2018,9,24,Monday,Tue,15,Afternoon,Fall,Fulbright,Miscellaneous,Miscellaneous,baked beans,Room Temperature,1,5.8,1.9169,0,1
+2018-09-24,2018,9,24,Monday,Tue,15,Afternoon,Fall,Catering,Sauces & Soups,Gravy/Sauce,spinach dip,Unknown,1,8.3,2.23,0,1
+2018-09-24,2018,9,24,Monday,Tue,15,Afternoon,Fall,Catering,Fruit,Fruit,tomato,Unknown,1,0.8,0.5878,0,0
+2018-09-24,2018,9,24,Monday,Tue,15,Afternoon,Fall,Catering,Protein,Protein,beef,Freezer,1,12.4,2.5953,1,1
+2018-09-24,2018,9,24,Monday,Tue,15,Afternoon,Fall,Catering,Vegetables,Vegetables,cauliflower,Unknown,1,30.6,3.4532,1,1
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,gravy,Freezer,1,3.3,1.4586,0,0
+2018-09-24,2018,9,24,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,corn,Room Temperature,1,6.0,1.9459,0,1
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Bread,rolls,Hot Line,1,0.9,0.6419,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Bread,rolls,Hot Line,1,1.1,0.7419,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,squash and red peppers,Hot Line,1,2.7,1.3083,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,corn,Hot Line,1,1.2,0.7885,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,asian noodles and veggies,Hot Line,1,2.5,1.2528,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,fried okra,Hot Line,1,0.9,0.6419,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,yellow zucchini,Hot Line,1,2.8,1.335,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrots and beets,Hot Line,1,2.9,1.361,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,grilled chicken,Hot Line,1,3.1,1.411,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,toasted ravioli,Room Temperature,1,2.0,1.0986,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Potatoes & Fries,Potato,french fries,Room Temperature,1,1.7,0.9933,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,grilled zucchini and squash,Room Temperature,1,2.5,1.2528,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,waffles,Freezer,1,0.01,0.01,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Potatoes & Fries,Potato,tater tots,Freezer,1,1.4,0.8755,0,0
+2018-09-24,2018,9,24,Monday,Tue,8,Morning,Fall,Union,Pre-Packaged,Au Bon Pain/Sandwiches,unspecified,Fridge,1,0.9,0.6419,0,0
+2018-09-24,2018,9,24,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,toasted ravioli,Hot Line,1,0.6,0.47,0,0
+2018-09-24,2018,9,24,Monday,Tue,15,Afternoon,Fall,Catering,Fruit,Fruit,watermelon (whole),Unknown,1,15.9,2.8273,1,1
+2018-09-30,2018,9,30,Sunday,Mon,14,Afternoon,Fall,Union,Bakery & Desserts,Au Bon Pain/Pastry or bakery goods,unspecified,Fridge,1,1.6,0.9555,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rolls,Hot Line,1,0.01,0.01,0,0
+2018-10-01,2018,10,1,Monday,Tue,8,Morning,Fall,Union,Bakery & Desserts,Einstein Bros./Bagels,unspecified,Room Temperature,1,1.6,0.9555,0,0
+2018-10-01,2018,10,1,Monday,Tue,8,Morning,Fall,Union,Bakery & Desserts,Au Bon Pain/Pastry or bakery goods,unspecified,Room Temperature,1,0.8,0.5878,0,0
+2018-10-01,2018,10,1,Monday,Thu,8,Morning,Fall,Brough,Grains & Bread,Grain,pasta,Fridge,1,12.0,2.5649,1,1
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,chicken,Fridge,1,4.1,1.6292,0,1
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,white gravy,Freezer,1,4.5,1.7047,0,1
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,gravy,Hot Line,1,5.0,1.7918,0,1
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rice,Freezer,1,2.6,1.2809,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,scrambled eggs,Freezer,1,1.5,0.9163,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,blueberry pancakes,Fridge,1,1.4,0.8755,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,pork and green beans,Freezer,1,6.9,2.0669,0,1
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,2.5,1.2528,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,white gravy,Hot Line,1,2.7,1.3083,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Pizza,cheese pizza,Hot Line,1,3.1,1.411,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,beets,Hot Line,1,1.6,0.9555,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,sausage,Freezer,1,1.9,1.0647,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,lima beans,Hot Line,1,1.9,1.0647,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,califlower,Hot Line,1,1.1,0.7419,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,pasta and alfredo sauce,Hot Line,1,2.4,1.2238,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,lima beans,Hot Line,1,2.3,1.1939,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,breadsticks,Hot Line,1,0.01,0.01,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,black beans,Hot Line,1,3.7,1.5476,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,breadsticks,Hot Line,1,1.6,0.9555,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,pork,Fridge,1,1.6,0.9555,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Potatoes & Fries,Potato,curly fries,Hot Line,1,0.9,0.6419,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,3.7,1.5476,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,corn,Hot Line,1,4.4,1.6864,0,1
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,3.8,1.5686,0,0
+2018-10-01,2018,10,1,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.9,0.6419,0,0
+2018-10-07,2018,10,7,Sunday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain,pasta,Fridge,1,4.0,1.6094,0,0
+2018-10-07,2018,10,7,Sunday,Mon,14,Afternoon,Fall,Union,Pre-Packaged,Au Bon Pain/Entree salads,unspecified,Fridge,1,0.7,0.5306,0,0
+2018-10-07,2018,10,7,Sunday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,tomato,Fridge,1,5.4,1.8563,0,1
+2018-10-07,2018,10,7,Sunday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain,pasta,Fridge,1,2.6,1.2809,0,0
+2018-10-08,2018,10,8,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,potatoes,Fridge,1,5.6,1.8871,0,1
+2018-10-08,2018,10,8,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,beef,Fridge,1,2.9,1.361,0,0
+2018-10-08,2018,10,8,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,mac & cheese,Fridge,1,5.0,1.7918,0,1
+2018-10-08,2018,10,8,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,beets,Fridge,1,6.1,1.9601,0,1
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,mushrooms,Fridge,1,3.6,1.5261,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain,bread,Fridge,1,1.6,0.9555,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain,pasta,Fridge,1,3.0,1.3863,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,fried chicken,Fridge,1,4.0,1.6094,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain,mashed potato,Fridge,1,2.8,1.335,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,zucchini,Fridge,1,4.8,1.7579,0,1
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,meatballs,Fridge,1,3.5,1.5041,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain,rice,Fridge,1,4.5,1.7047,0,1
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain,egg rolls,Fridge,1,0.8,0.5878,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,chicken,Fridge,1,5.5,1.8718,0,1
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain,rice,Fridge,1,3.1,1.411,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,mushrooms,Hot Line,1,0.8,0.5878,0,0
+2018-10-08,2018,10,8,Monday,Tue,8,Morning,Fall,Union,Bakery & Desserts,Au Bon Pain/Pastry or bakery goods,unspecified,Room Temperature,1,2.3,1.1939,0,0
+2018-10-08,2018,10,8,Monday,Tue,8,Morning,Fall,Union,Pre-Packaged,Au Bon Pain/Sandwiches,unspecified,Fridge,1,0.6,0.47,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Quiche,quiche,Freezer,1,1.3,0.8329,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,chicken,Fridge,1,4.6,1.7228,0,1
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,white gravy,Freezer,1,3.6,1.5261,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,tater tots,Hot Line,1,2.4,1.2238,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Miscellaneous,corn dogs,Hot Line,1,0.01,0.01,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Miscellaneous,egg rolls,Hot Line,1,0.01,0.01,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Pizza,all pizza,Hot Line,1,2.6,1.2809,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,curly fries,Hot Line,1,0.01,0.01,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,green beans,Hot Line,1,1.1,0.7419,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,mixed vegetables,Hot Line,1,1.3,0.8329,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,1.8,1.0296,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,potatoe wedges,Hot Line,1,1.9,1.0647,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,white rice,Hot Line,1,3.8,1.5686,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,refried beans,Hot Line,1,3.1,1.411,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,onions,Hot Line,1,0.6,0.47,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,mixed vegetables with onion,Hot Line,1,1.2,0.7885,0,0
+2018-10-08,2018,10,8,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.6,0.47,0,0
+2018-10-21,2018,10,21,Sunday,Mon,14,Afternoon,Fall,Union,Protein,Au Bon Pain/Boiled eggs,unspecified,Fridge,1,0.1,0.0953,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,dinner rolls,Fridge,1,1.1,0.7419,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,green beans,Fridge,1,1.1,0.7419,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,broccoli,Fridge,1,1.2,0.7885,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,beef,Fridge,1,2.0,1.0986,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,sausage,Fridge,1,3.8,1.5686,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,sausage,Fridge,1,1.9,1.0647,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,mac & cheese,Fridge,1,5.5,1.8718,0,1
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,beans,Fridge,1,3.9,1.5892,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,pasta,Fridge,1,3.6,1.5261,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,sausage,Fridge,1,4.7,1.7405,0,1
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,eggs,Fridge,1,4.1,1.6292,0,1
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,egg rolls,Fridge,1,2.8,1.335,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,chicken,Fridge,1,9.1,2.3125,0,1
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,ground beef,Fridge,1,6.6,2.0281,0,1
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,black beans,Fridge,1,5.8,1.9169,0,1
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,rice,Fridge,1,5.2,1.8245,0,1
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,green beans,Fridge,1,3.1,1.411,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,pasta,Fridge,1,3.0,1.3863,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,asian veggies and chicken,Hot Line,1,0.01,0.01,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,pasta,Fridge,1,2.2,1.1632,0,0
+2018-10-22,2018,10,22,Monday,Tue,8,Morning,Fall,Union,Pre-Packaged,Au Bon Pain/Sandwiches,unspecified,Fridge,1,0.6,0.47,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,seasoned tomato slices,Hot Line,1,0.7,0.5306,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rolls,Hot Line,1,0.01,0.01,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,3.9,1.5892,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,corn,Hot Line,1,1.2,0.7885,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Potatoes & Fries,Potato,french fries,Hot Line,1,1.9,1.0647,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Pizza,cheese pizza,Hot Line,1,2.8,1.335,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,brisket,Hot Line,1,1.5,0.9163,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,zucchini,Hot Line,1,5.2,1.8245,0,1
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,seasoned tomato slices,Hot Line,1,1.6,0.9555,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,corn,Hot Line,1,0.8,0.5878,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,sweet potato,Fridge,1,3.3,1.4586,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,1.3,0.8329,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Bread,rolls,Hot Line,1,0.01,0.01,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,hot dogs,Hot Line,1,0.01,0.01,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,egg rolls,Hot Line,1,1.1,0.7419,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,1.8,1.0296,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,onions and peppers,Hot Line,1,0.9,0.6419,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,sweet potato,Fridge,1,2.3,1.1939,0,0
+2018-10-22,2018,10,22,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,pork,Fridge,1,4.9,1.775,0,1
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,broccoli,Fridge,1,0.8,0.5878,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,sausage,Fridge,1,1.2,0.7885,0,0
+2018-10-22,2018,10,22,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,chicken,Fridge,1,9.7,2.3702,0,1
+2018-10-28,2018,10,28,Sunday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,salmon,Fridge,1,3.9,1.5892,0,0
+2018-10-28,2018,10,28,Sunday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,sausage,Fridge,1,3.0,1.3863,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,buffalo chicken,Hot Line,1,3.3,1.4586,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,pastries,Room Temperature,1,1.6,0.9555,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,mashed potato,Fridge,1,7.0,2.0794,0,1
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,pepperoni pizza,Hot Line,1,2.2,1.1632,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,corn,Hot Line,1,2.5,1.2528,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,green beans,Hot Line,1,0.6,0.47,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,baked beans,Fridge,1,5.7,1.9021,0,1
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,chipotle bbq chicken,Fridge,1,7.2,2.1041,0,1
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Brough,Protein,Protein,curry tofu,Fridge,1,1.0,0.6931,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,sweet and sour beef with vegetables,Hot Line,1,0.7,0.5306,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,sweet potato,Fridge,1,3.5,1.5041,0,0
+2018-10-29,2018,10,29,Monday,Tue,15,Afternoon,Fall,Catering,Miscellaneous,Miscellaneous,unspecified,Unknown,1,3.5,1.5041,0,0
+2018-10-29,2018,10,29,Monday,Tue,15,Afternoon,Fall,Catering,Grains & Bread,Grain,pasta salad,Unknown,1,10.0,2.3979,0,1
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,zucchini,Fridge,1,6.1,1.9601,0,1
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,corn,Fridge,1,2.2,1.1632,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Brough,Vegetables,Veggies,green beans,Fridge,1,5.0,1.7918,0,1
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,lima beans,Hot Line,1,2.2,1.1632,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,sweet potato,Hot Line,1,4.1,1.6292,0,1
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,1.6,0.9555,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Fruit,Fruit,pears,Room Temperature,1,3.4,1.4816,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,lima beans,Hot Line,1,2.2,1.1632,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,4.5,1.7047,0,1
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,2.4,1.2238,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rolls,Hot Line,1,0.6,0.47,0,0
+2018-10-29,2018,10,29,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Miscellaneous,egg rolls,Hot Line,1,1.1,0.7419,0,0
+2018-11-04,2018,11,4,Sunday,Tue,14,Afternoon,Fall,Brough,Protein,Protein,chicken wings,Fridge,1,8.0,2.1972,0,1
+2018-11-04,2018,11,4,Sunday,Tue,14,Afternoon,Fall,Brough,Protein,Protein,chicken curry,Fridge,1,9.0,2.3026,0,1
+2018-11-05,2018,11,5,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,onion,Fridge,1,5.1,1.8083,0,1
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,roasted veggies,Fridge,1,2.4,1.2238,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,beans,Fridge,1,1.3,0.8329,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,chicken,Fridge,1,4.1,1.6292,0,1
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,beans,Fridge,1,5.0,1.7918,0,1
+2018-11-05,2018,11,5,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,rice,Fridge,1,4.2,1.6487,0,1
+2018-11-05,2018,11,5,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,beans,Fridge,1,2.6,1.2809,0,0
+2018-11-05,2018,11,5,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,broccoli,Fridge,1,0.8,0.5878,0,0
+2018-11-05,2018,11,5,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,pork,Fridge,1,3.0,1.3863,0,0
+2018-11-05,2018,11,5,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,sweet potato,Fridge,1,1.2,0.7885,0,0
+2018-11-05,2018,11,5,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,rice,Fridge,1,3.6,1.5261,0,0
+2018-11-05,2018,11,5,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,potatoes,Fridge,1,3.0,1.3863,0,0
+2018-11-05,2018,11,5,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,green beans,Fridge,1,1.8,1.0296,0,0
+2018-11-05,2018,11,5,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,sweet potato,Fridge,1,5.2,1.8245,0,1
+2018-11-05,2018,11,5,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,green beans,Fridge,1,2.4,1.2238,0,0
+2018-11-05,2018,11,5,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,green beans,Fridge,1,1.9,1.0647,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,eggs,Fridge,1,3.5,1.5041,0,0
+2018-11-05,2018,11,5,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,rice,Fridge,1,3.5,1.5041,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,steak,Fridge,1,1.5,0.9163,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain,pasta,Fridge,1,2.0,1.0986,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,spinach,Fridge,1,2.8,1.335,0,0
+2018-11-05,2018,11,5,Monday,Tue,8,Morning,Fall,Union,Pre-Packaged,Au Bon Pain/Entree salads,unspecified,Fridge,1,0.9,0.6419,0,0
+2018-11-05,2018,11,5,Monday,Tue,8,Morning,Fall,Union,Pre-Packaged,Au Bon Pain/Sandwiches,unspecified,Fridge,1,0.5,0.4055,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Rolls,rolls,Hot Line,1,0.6,0.47,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,1.4,0.8755,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,beans,Fridge,1,4.4,1.6864,0,1
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Miscellaneous,corn dogs,Hot Line,1,1.5,0.9163,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,breadsticks,Hot Line,1,0.8,0.5878,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,pasta with marinara sauce,Hot Line,1,3.0,1.3863,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,leeks?,Hot Line,1,0.2,0.1823,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Egg Rolls,egg rolls,Hot Line,1,2.2,1.1632,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Miscellaneous,chicken and carrots,Freezer,1,7.9,2.1861,0,1
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Potatoes & Fries,Fries,potato wedges,Hot Line,1,4.1,1.6292,0,1
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Pizza,cheese pizza,Hot Line,1,2.2,1.1632,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,1.2,0.7885,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Potatoes & Fries,Fries,french fries,Hot Line,1,0.9,0.6419,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,grilled zucchini and squash,Hot Line,1,2.6,1.2809,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.6,0.47,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,beef,Fridge,1,2.8,1.335,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,sweet potatoes,Freezer,1,2.7,1.3083,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,gravy,Freezer,1,7.9,2.1861,0,1
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,white gravy,Hot Line,1,2.7,1.3083,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,turkey,Fridge,1,1.9,1.0647,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,meatballs,Freezer,1,1.9,1.0647,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,marinara sauce,Hot Line,1,1.9,1.0647,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,breadsticks,Hot Line,1,0.7,0.5306,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,chicken breast,Hot Line,1,3.4,1.4816,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,sweet potatoes and onion,Hot Line,1,2.0,1.0986,0,0
+2018-11-05,2018,11,5,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,rice,Hot Line,1,1.5,0.9163,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,pasta,Hot Line,1,1.7,0.9933,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,corn,Fridge,1,3.1,1.411,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,okra,Fridge,1,1.6,0.9555,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,potatoes,Fridge,1,1.9,1.0647,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,sweet potato,Fridge,1,1.8,1.0296,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,brown gravy,Hot Line,1,3.6,1.5261,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Miscellaneous,corn dogs,Hot Line,1,1.6,0.9555,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Pizza,all pizza,Hot Line,1,1.2,0.7885,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,breadsticks,Hot Line,1,0.1,0.0953,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Miscellaneous,mashed potatoes,Hot Line,1,1.3,0.8329,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,green beans,Hot Line,1,2.4,1.2238,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,green beans,Hot Line,1,0.1,0.0953,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,1.2,0.7885,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,mushrooms,Hot Line,1,0.7,0.5306,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,1.4,0.8755,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,grilled zucchini and squash,Hot Line,1,2.7,1.3083,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Potatoes & Fries,Fries,french fries,Hot Line,1,0.1,0.0953,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,spinach,Hot Line,1,2.0,1.0986,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,gravy,Hot Line,1,1.8,1.0296,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,sweet potato,Fridge,1,2.3,1.1939,0,0
+2018-11-12,2018,11,12,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,green beans,Fridge,1,1.9,1.0647,0,0
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,bbq chicken,Room Temperature,1,2.3,1.1939,0,0
+2018-11-19,2018,11,19,Monday,Tue,8,Morning,Fall,Union,Bakery & Desserts,Au Bon Pain/Pastry or bakery goods,unspecified,Room Temperature,1,7.0,2.0794,0,1
+2018-11-19,2018,11,19,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,beef taco,Fridge,1,7.6,2.1518,0,1
+2018-11-19,2018,11,19,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,carrots,Hot Line,1,0.5,0.4055,0,0
+2018-11-19,2018,11,19,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,pork,Hot Line,1,0.5,0.4055,0,0
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,corn,Hot Line,1,1.2,0.7885,0,0
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Miscellaneous,pizza,Hot Line,1,0.7,0.5306,0,0
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,gravy,Hot Line,1,2.5,1.2528,0,0
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,cheese sauce,Hot Line,1,4.0,1.6094,0,0
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,curly fries,Hot Line,1,0.02,0.0198,0,0
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,marinara sauce,Hot Line,1,2.3,1.1939,0,0
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,0.01,0.01,0,0
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.01,0.01,0,0
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,alfredo pasta,Hot Line,1,1.4,0.8755,0,0
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,squash,Hot Line,1,2.0,1.0986,0,0
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,bbq chicken,Hot Line,1,3.5,1.5041,0,0
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,4.4,1.6864,0,1
+2018-11-19,2018,11,19,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,corn,Room Temperature,1,2.8,1.335,0,0
+2018-11-26,2018,11,26,Monday,Tue,15,Afternoon,Fall,Catering,Vegetables,Vegetables,butternut squash,Unknown,1,18.4,2.9653,1,1
+2018-11-26,2018,11,26,Monday,Tue,15,Afternoon,Fall,Catering,Vegetables,Vegetables,collared greens,Unknown,1,9.7,2.3702,0,1
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,cheddar broccoli soup,Hot Line,1,6.8,2.0541,0,1
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,tomato sauce,Hot Line,1,3.1,1.411,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,pasta and veggies,Hot Line,1,1.8,1.0296,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rolls,Hot Line,1,0.1,0.0953,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.7,0.5306,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Miscellaneous,pizza,Hot Line,1,0.7,0.5306,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,breadsticks,Hot Line,1,0.1,0.0953,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,brautworst,Hot Line,1,2.0,1.0986,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,potatoe wedges,Hot Line,1,1.9,1.0647,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,1.4,0.8755,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,2.2,1.1632,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,curly fries,Hot Line,1,0.6,0.47,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,corn,Hot Line,1,0.6,0.47,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,squash,Hot Line,1,2.4,1.2238,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,butternut squash,Hot Line,1,3.1,1.411,0,0
+2018-11-26,2018,11,26,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,refried beans,Hot Line,1,4.7,1.7405,0,1
+2018-12-02,2018,12,2,Sunday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,potatoes,Fridge,1,4.0,1.6094,0,0
+2018-12-02,2018,12,2,Sunday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,rice,Fridge,1,4.7,1.7405,0,1
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,green beans,Fridge,1,3.7,1.5476,0,0
+2018-12-03,2018,12,3,Monday,Tue,15,Afternoon,Fall,Fulbright,Vegetables,Vegetables,carrots,Fridge,1,3.1,1.411,0,0
+2018-12-03,2018,12,3,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,chicken,Fridge,1,3.0,1.3863,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain,rice,Fridge,1,1.6,0.9555,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,sausage,Fridge,1,3.5,1.5041,0,0
+2018-12-03,2018,12,3,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,rice,Fridge,1,5.0,1.7918,0,1
+2018-12-03,2018,12,3,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,rice,Fridge,1,3.8,1.5686,0,0
+2018-12-03,2018,12,3,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,pinto beans,Fridge,1,6.9,2.0669,0,1
+2018-12-03,2018,12,3,Monday,Tue,15,Afternoon,Fall,Fulbright,Protein,Protein,pork,Fridge,1,3.1,1.411,0,0
+2018-12-03,2018,12,3,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,rice,Fridge,1,3.1,1.411,0,0
+2018-12-03,2018,12,3,Monday,Tue,16,Afternoon,Fall,Catering,Protein,Protein,tuna salad,Unknown,1,5.0,1.7918,0,1
+2018-12-03,2018,12,3,Monday,Tue,16,Afternoon,Fall,Catering,Miscellaneous,Miscellaneous,baked beans with bacon,Unknown,1,5.2,1.8245,0,1
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,kale,Fridge,1,3.7,1.5476,0,0
+2018-12-03,2018,12,3,Monday,Tue,15,Afternoon,Fall,Fulbright,Grains & Bread,Grain,rice,Fridge,1,5.5,1.8718,0,1
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,egg rolls,Fridge,1,1.1,0.7419,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rolls,Hot Line,1,0.7,0.5306,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,pasta and alfredo sauce,Hot Line,1,3.1,1.411,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,breadsticks,Hot Line,1,1.5,0.9163,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,zuchinni,Hot Line,1,1.6,0.9555,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Sauces & Soups,Gravy/Sauce,marinara sauce,Hot Line,1,2.4,1.2238,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,potatoe wedges,Hot Line,1,1.7,0.9933,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Miscellaneous,Miscellaneous,all pizza,Hot Line,1,2.8,1.335,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,pasta,Hot Line,1,2.0,1.0986,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,spicy chicken,Hot Line,1,0.8,0.5878,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrots,Hot Line,1,0.9,0.6419,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,chicken,Hot Line,1,1.8,1.0296,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,broccoli,Hot Line,1,0.8,0.5878,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Protein,Protein,spicy chicken,Hot Line,1,1.4,0.8755,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,alfredo pasta,Hot Line,1,0.9,0.6419,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,cauliflower,Hot Line,1,0.9,0.6419,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,mixed vegetables,Hot Line,1,0.01,0.01,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Grains & Bread,Grain,rice,Hot Line,1,3.8,1.5686,0,0
+2018-12-03,2018,12,3,Monday,Tue,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,peas,Hot Line,1,0.1,0.0953,0,0
+2018-12-09,2018,12,9,Sunday,Wed,13,Afternoon,Fall,Fulbright,Protein,Protein,pork,Fridge,1,2.8,1.335,0,0
+2018-12-09,2018,12,9,Sunday,Wed,13,Afternoon,Fall,Fulbright,Sauces & Soups,Gravy/Sauce,gravy,Fridge,1,5.7,1.9021,0,1
+2018-12-09,2018,12,9,Sunday,Wed,13,Afternoon,Fall,Fulbright,Protein,Protein,chicken,Fridge,1,7.0,2.0794,0,1
+2019-01-28,2019,1,28,Monday,Tue,14,Afternoon,Spring,Fulbright,Potatoes & Fries,Potatoes/Fries,roasted red potatoes,Fridge,1,4.7,1.7405,0,1
+2019-01-28,2019,1,28,Monday,Tue,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"sanwiches, parfait, fruit",Fridge,0,18.9,2.9907,1,1
+2019-01-28,2019,1,28,Monday,Tue,15,Afternoon,Spring,Fulbright,Potatoes & Fries,Potatoes/Fries,potatoes,Fridge,1,2.9,1.361,0,0
+2019-01-28,2019,1,28,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain (Rice/Bread),basmati rice,Hot Line,1,2.5,1.2528,0,0
+2019-01-28,2019,1,28,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,spicy green beans,Hot Line,1,3.6,1.5261,0,0
+2019-01-28,2019,1,28,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,eggs,Fridge,1,3.3,1.4586,0,0
+2019-01-30,2019,1,30,Wednesday,Thu,14,Afternoon,Spring,Brough,Miscellaneous,Dairy (Milk/Cheese),sliced cheese,Fridge,0,29.9,3.4308,1,1
+2019-01-30,2019,1,30,Wednesday,Thu,8,Morning,Spring,Union,Potatoes & Fries,Potatoes/Fries,10 bags potatoe chips,Room Temperature,0,0.9,0.6419,0,0
+2019-02-01,2019,2,1,Friday,Sat,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,pastry,Fridge,0,2.5,1.2528,0,0
+2019-02-04,2019,2,4,Monday,Tue,15,Afternoon,Spring,Union,Bakery & Desserts,Dessert/Pastries/Bagels,peach cobbler,Fridge,1,6.1,1.9601,0,1
+2019-02-04,2019,2,4,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Protein,tandoori chicken,Fridge,1,3.1,1.411,0,0
+2019-02-04,2019,2,4,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,salisbury steak,Fridge,1,1.9,1.0647,0,0
+2019-02-04,2019,2,4,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,zucchini and squash,Fridge,1,4.6,1.7228,0,1
+2019-02-04,2019,2,4,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chicken taco meat,Fridge,1,6.7,2.0412,0,1
+2019-02-04,2019,2,4,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,parmesan roasted carrots,Fridge,1,3.5,1.5041,0,0
+2019-02-04,2019,2,4,Monday,Tue,14,Afternoon,Spring,Fulbright,Potatoes & Fries,Potatoes/Fries,potatoes,Fridge,1,3.0,1.3863,0,0
+2019-02-04,2019,2,4,Monday,Tue,14,Afternoon,Spring,Fulbright,Vegetables,Vegetables,parmesan carrots,Fridge,1,3.9,1.5892,0,0
+2019-02-04,2019,2,4,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Protein,eggs,Fridge,1,5.5,1.8718,0,1
+2019-02-04,2019,2,4,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Protein,sausage,Fridge,1,2.3,1.1939,0,0
+2019-02-04,2019,2,4,Monday,Tue,14,Afternoon,Spring,Fulbright,Vegetables,Vegetables,green peas,Fridge,1,4.2,1.6487,0,1
+2019-02-04,2019,2,4,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain (Rice/Bread),spanish green rice,Fridge,1,3.1,1.411,0,0
+2019-02-04,2019,2,4,Monday,Tue,14,Afternoon,Spring,Fulbright,Grains & Bread,Grain (Rice/Bread),flour tortillas,Fridge,1,1.6,0.9555,0,0
+2019-02-04,2019,2,4,Monday,Tue,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"fruit cups, parfaits",Fridge,0,8.9,2.2925,0,1
+2019-02-04,2019,2,4,Monday,Tue,19,Evening,Spring,Other,Protein,Protein,shrimp,Hot Line,1,3.7,1.5476,0,0
+2019-02-04,2019,2,4,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Legumes (Beans/Nuts),refried beans with bacon,Fridge,1,3.3,1.4586,0,0
+2019-02-05,2019,2,5,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),vegetarian deluxe salad,Fridge,0,1.1,0.7419,0,0
+2019-02-05,2019,2,5,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),two tomato caprese sandwich,Fridge,0,0.6,0.47,0,0
+2019-02-05,2019,2,5,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),veggie and hummus wrap,Fridge,0,1.2,0.7885,0,0
+2019-02-05,2019,2,5,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),ham and two cheese,Fridge,0,0.8,0.5878,0,0
+2019-02-06,2019,2,6,Wednesday,Thu,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),3 salads,Fridge,0,1.4,0.8755,0,0
+2019-02-06,2019,2,6,Wednesday,Thu,8,Morning,Spring,Union,Fruit,Fruit,fruit cup,Fridge,0,0.35,0.3001,0,0
+2019-02-06,2019,2,6,Wednesday,Thu,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donuts,Fridge,0,72.9,4.3027,1,1
+2019-02-08,2019,2,8,Friday,Sat,8,Morning,Spring,Union,Bakery & Desserts,Dessert/Pastries/Bagels,pastries,Fridge,0,1.2,0.7885,0,0
+2019-02-10,2019,2,10,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),bon-to-go 1x cheese & fruit 5 x hummus,Fridge,0,2.6,1.2809,0,0
+2019-02-10,2019,2,10,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"fresh grapes x1, strawberry cup x6",Fridge,0,2.2,1.1632,0,0
+2019-02-10,2019,2,10,Sunday,Fri,14,Afternoon,Spring,Pomfret,Grains & Bread,Grain (Rice/Bread),white rice,Hot Line,1,1.3,0.8329,0,0
+2019-02-10,2019,2,10,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),hard-boiled eggs,Fridge,0,0.1,0.0953,0,0
+2019-02-10,2019,2,10,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"veggie & hummus wrap, chicken caesar wrap",Fridge,0,1.7,0.9933,0,0
+2019-02-11,2019,2,11,Monday,Tue,14,Afternoon,Spring,Fulbright,Grains & Bread,Grain (Rice/Bread),tortillas,Fridge,1,1.6,0.9555,0,0
+2019-02-11,2019,2,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,sausage,Fridge,1,3.9,1.5892,0,0
+2019-02-11,2019,2,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,green beans and broccoli,Fridge,1,3.0,1.3863,0,0
+2019-02-11,2019,2,11,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Legumes (Beans/Nuts),beans,Fridge,1,5.9,1.9315,0,1
+2019-02-11,2019,2,11,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Protein,chicken,Fridge,1,4.5,1.7047,0,1
+2019-02-11,2019,2,11,Monday,Tue,14,Afternoon,Spring,Fulbright,Vegetables,Vegetables,mushrooms,Fridge,1,2.7,1.3083,0,0
+2019-02-11,2019,2,11,Monday,Tue,14,Afternoon,Spring,Fulbright,Vegetables,Vegetables,peas and carrots,Fridge,1,4.4,1.6864,0,1
+2019-02-11,2019,2,11,Monday,Tue,14,Afternoon,Spring,Fulbright,Vegetables,Vegetables,carrots and peas,Fridge,1,5.8,1.9169,0,1
+2019-02-11,2019,2,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,squash,Fridge,1,4.0,1.6094,0,0
+2019-02-11,2019,2,11,Monday,Tue,14,Afternoon,Spring,Fulbright,Vegetables,Vegetables,zucchini,Fridge,1,4.4,1.6864,0,1
+2019-02-11,2019,2,11,Monday,Tue,14,Afternoon,Spring,Fulbright,Grains & Bread,Grain (Rice/Bread),white rice,Fridge,1,4.4,1.6864,0,1
+2019-02-11,2019,2,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,meatballs,Fridge,1,7.8,2.1748,0,1
+2019-02-11,2019,2,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,scrambled eggs,Fridge,1,3.7,1.5476,0,0
+2019-02-11,2019,2,11,Monday,Tue,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"hard-boiled eggs, fruit cups, parfaits",Fridge,0,7.5,2.1401,0,1
+2019-02-11,2019,2,11,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Protein,chicken,Fridge,1,5.5,1.8718,0,1
+2019-02-11,2019,2,11,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Protein,pork sausage link,Fridge,1,2.5,1.2528,0,0
+2019-02-11,2019,2,11,Monday,Tue,14,Afternoon,Spring,Fulbright,Vegetables,Vegetables,sweet potato,Fridge,1,4.2,1.6487,0,1
+2019-02-12,2019,2,12,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),chicken cobb avocado salad,Fridge,0,1.9,1.0647,0,0
+2019-02-12,2019,2,12,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),thai peanut chicken salad,Fridge,0,0.8,0.5878,0,0
+2019-02-12,2019,2,12,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),vegetarian deluxe salad,Fridge,0,0.9,0.6419,0,0
+2019-02-12,2019,2,12,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),chipotle turkey and avocado,Fridge,0,0.7,0.5306,0,0
+2019-02-12,2019,2,12,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),veggie and hummus wrap,Fridge,0,1.0,0.6931,0,0
+2019-02-12,2019,2,12,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),thai peanut chicken wrap,Fridge,0,1.0,0.6931,0,0
+2019-02-12,2019,2,12,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),napa chicken and avocado wrap,Fridge,0,0.9,0.6419,0,0
+2019-02-12,2019,2,12,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),ham and two cheese,Fridge,0,0.7,0.5306,0,0
+2019-02-12,2019,2,12,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),chicken caesar salad,Fridge,0,1.3,0.8329,0,0
+2019-02-13,2019,2,13,Wednesday,Thu,8,Morning,Spring,Union,Vegetables,Vegetables,salads,Fridge,0,0.9,0.6419,0,0
+2019-02-13,2019,2,13,Wednesday,Thu,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donuts,Fridge,0,101.3,4.6279,1,1
+2019-02-17,2019,2,17,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),chipotle turkey and avocado sandwiches,Fridge,0,1.2,0.7885,0,0
+2019-02-17,2019,2,17,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),strawberries,Fridge,0,1.5,0.9163,0,0
+2019-02-17,2019,2,17,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),blueberry parfait,Fridge,0,3.1,1.411,0,0
+2019-02-17,2019,2,17,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),2 chicken cesar salads,Fridge,0,1.6,0.9555,0,0
+2019-02-17,2019,2,17,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),fruit salad,Fridge,0,1.6,0.9555,0,0
+2019-02-17,2019,2,17,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),hard boiled eggs,Fridge,0,0.6,0.47,0,0
+2019-02-17,2019,2,17,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),cesar wrap,Fridge,0,0.7,0.5306,0,0
+2019-02-17,2019,2,17,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),fresh grapes,Fridge,0,0.6,0.47,0,0
+2019-02-17,2019,2,17,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),vegetable salads and chicken salad,Fridge,0,2.7,1.3083,0,0
+2019-02-17,2019,2,17,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),4 sandwiches,Fridge,0,2.7,1.3083,0,0
+2019-02-18,2019,2,18,Monday,Tue,13,Afternoon,Spring,Other,Vegetables,Vegetables,bruise sprouts and squash,Fridge,1,6.0,1.9459,0,1
+2019-02-18,2019,2,18,Monday,Tue,13,Afternoon,Spring,Other,Protein,Protein,beef,Fridge,1,8.5,2.2513,0,1
+2019-02-18,2019,2,18,Monday,Tue,13,Afternoon,Spring,Other,Grains & Bread,Grain (Rice/Bread),rice,Fridge,1,12.0,2.5649,1,1
+2019-02-18,2019,2,18,Monday,Tue,14,Afternoon,Spring,Brough,Protein,Protein,pork salsa verda,Fridge,1,10.27,2.4221,0,1
+2019-02-18,2019,2,18,Monday,Tue,15,Afternoon,Spring,Fulbright,Sauces & Soups,Soup/Sauce/Gravy,marinara,Fridge,1,3.4,1.4816,0,0
+2019-02-18,2019,2,18,Monday,Tue,15,Afternoon,Spring,Fulbright,Potatoes & Fries,Potatoes/Fries,potatoes,Fridge,1,2.4,1.2238,0,0
+2019-02-18,2019,2,18,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,pork sausage patty,Fridge,1,2.0,1.0986,0,0
+2019-02-18,2019,2,18,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,bbq,Fridge,1,3.3,1.4586,0,0
+2019-02-18,2019,2,18,Monday,Tue,15,Afternoon,Spring,Union,Bakery & Desserts,Dessert/Pastries/Bagels,cookies with peanuts,Room Temperature,1,0.8,0.5878,0,0
+2019-02-18,2019,2,18,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,spaghetti and chicken parmesan,Fridge,1,4.2,1.6487,0,1
+2019-02-18,2019,2,18,Monday,Tue,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"fruit, parfaits",Fridge,0,16.2,2.8449,1,1
+2019-02-18,2019,2,18,Monday,Tue,19,Evening,Spring,Other,Grains & Bread,Grain (Rice/Bread),pasta,Fridge,1,4.5,1.7047,0,1
+2019-02-20,2019,2,20,Wednesday,Thu,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donuts,Fridge,0,7.68,2.161,0,1
+2019-02-20,2019,2,20,Wednesday,Thu,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),2 salads,Fridge,0,1.6,0.9555,0,0
+2019-02-20,2019,2,20,Wednesday,Thu,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),5 sandwich boxes,Fridge,0,3.7,1.5476,0,0
+2019-02-24,2019,2,24,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),salad,Fridge,0,0.7,0.5306,0,0
+2019-02-24,2019,2,24,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),greek vanilla yogurt & strawberry parfait/blueberry yogurt & wild blueberry parfait,Fridge,0,3.3,1.4586,0,0
+2019-02-24,2019,2,24,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),3 chipotle turkey avocado sandwiches,Fridge,0,2.1,1.1314,0,0
+2019-02-24,2019,2,24,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),strawberries and grapes,Fridge,0,2.3,1.1939,0,0
+2019-02-25,2019,2,25,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,cauliflower,Fridge,1,2.6,1.2809,0,0
+2019-02-25,2019,2,25,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chicken piccata,Fridge,1,2.7,1.3083,0,0
+2019-02-25,2019,2,25,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Legumes (Beans/Nuts),green beans,Fridge,1,3.5,1.5041,0,0
+2019-02-25,2019,2,25,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain (Rice/Bread),pasta,Fridge,1,2.4,1.2238,0,0
+2019-02-25,2019,2,25,Monday,Tue,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"fruit cup, parfait",Fridge,0,11.1,2.4932,0,1
+2019-02-25,2019,2,25,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain (Rice/Bread),hush puppies,Fridge,1,3.0,1.3863,0,0
+2019-02-25,2019,2,25,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,sausage,Fridge,1,2.5,1.2528,0,0
+2019-02-25,2019,2,25,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Legumes (Beans/Nuts),beans,Fridge,1,5.0,1.7918,0,1
+2019-02-25,2019,2,25,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chicken,Fridge,1,1.6,0.9555,0,0
+2019-02-25,2019,2,25,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,zucchini,Fridge,1,6.9,2.0669,0,1
+2019-02-25,2019,2,25,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Legumes (Beans/Nuts),beans,Fridge,1,3.0,1.3863,0,0
+2019-02-25,2019,2,25,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,spinach,Fridge,1,2.9,1.361,0,0
+2019-02-26,2019,2,26,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),napa chicken and avocado wrap,Fridge,0,0.7,0.5306,0,0
+2019-02-26,2019,2,26,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),turkey sausage and egg white muffin,Fridge,0,0.9,0.6419,0,0
+2019-02-26,2019,2,26,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"hummus, cucumber, pretzel crisps",Fridge,0,0.5,0.4055,0,0
+2019-02-26,2019,2,26,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),parfaits,Fridge,0,1.6,0.9555,0,0
+2019-02-26,2019,2,26,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),hard-boiled eggs,Fridge,0,0.6,0.47,0,0
+2019-02-26,2019,2,26,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),thai peanut chicken wrap,Fridge,0,0.6,0.47,0,0
+2019-02-27,2019,2,27,Wednesday,Thu,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),salad,Fridge,0,3.0,1.3863,0,0
+2019-02-27,2019,2,27,Wednesday,Thu,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),wrapped,Fridge,0,0.9,0.6419,0,0
+2019-02-27,2019,2,27,Wednesday,Thu,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donuts,Fridge,0,4.3,1.6677,0,1
+2019-02-28,2019,2,28,Thursday,Fri,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),salad,Fridge,0,1.0,0.6931,0,0
+2019-03-04,2019,3,4,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Protein,scrambled eggs,Fridge,1,3.0,1.3863,0,0
+2019-03-04,2019,3,4,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,corn,Hot Line,1,3.1,1.411,0,0
+2019-03-04,2019,3,4,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain (Rice/Bread),steam rice,Hot Line,1,3.5,1.5041,0,0
+2019-03-04,2019,3,4,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,orange chicken,Hot Line,1,1.5,0.9163,0,0
+2019-03-04,2019,3,4,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Legumes (Beans/Nuts),white beans and kale,Fridge,1,6.5,2.0149,0,1
+2019-03-05,2019,3,5,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),grape and chicken salad snack pack,Fridge,0,1.2,0.7885,0,0
+2019-03-05,2019,3,5,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),breakfast florentine,Fridge,0,0.5,0.4055,0,0
+2019-03-05,2019,3,5,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),grape cup,Fridge,0,1.0,0.6931,0,0
+2019-03-05,2019,3,5,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),market fruit cup,Fridge,0,1.3,0.8329,0,0
+2019-03-06,2019,3,6,Wednesday,Thu,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),salads,Fridge,0,2.2,1.1632,0,0
+2019-03-06,2019,3,6,Wednesday,Thu,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),wrap,Fridge,0,0.8,0.5878,0,0
+2019-03-06,2019,3,6,Wednesday,Thu,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donuts,Fridge,0,7.76,2.1702,0,1
+2019-03-07,2019,3,7,Thursday,Fri,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),salads,Fridge,0,1.8,1.0296,0,0
+2019-03-07,2019,3,7,Thursday,Fri,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),sandwiches,Fridge,0,2.6,1.2809,0,0
+2019-03-08,2019,3,8,Friday,Sat,8,Morning,Spring,Union,Grains & Bread,Grain (Rice/Bread),bagel,Room Temperature,0,1.2,0.7885,0,0
+2019-03-10,2019,3,10,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),turkey club sandwich,Fridge,1,0.7,0.5306,0,0
+2019-03-10,2019,3,10,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),thai peanut chicken salad,Fridge,1,0.8,0.5878,0,0
+2019-03-11,2019,3,11,Monday,Tue,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"fruit cups, parfaits",Fridge,0,3.0,1.3863,0,0
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Union,Bakery & Desserts,Dessert/Pastries/Bagels,cornbread,Fridge,1,1.5,0.9163,0,0
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,chicken,Fridge,1,5.5,1.8718,0,1
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain (Rice/Bread),herbed quinoa,Fridge,1,4.7,1.7405,0,1
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,cauliflower,Fridge,1,4.0,1.6094,0,0
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,carrots and parsnips,Fridge,1,3.0,1.3863,0,0
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,sausage links,Fridge,1,2.7,1.3083,0,0
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,hash browns,Fridge,1,4.65,1.7317,0,1
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Potatoes & Fries,Potatoes/Fries,mashed potatoes,Fridge,1,6.2,1.9741,0,1
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,smoky chili crusted chicken,Fridge,1,7.3,2.1163,0,1
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Grains & Bread,Grain (Rice/Bread),spanish rice,Fridge,1,3.5,1.5041,0,0
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Union,Bakery & Desserts,Dessert/Pastries/Bagels,"creme bulee, etc",Fridge,1,1.1,0.7419,0,0
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Union,Sauces & Soups,Soup/Sauce/Gravy,marinara,Fridge,1,4.0,1.6094,0,0
+2019-03-11,2019,3,11,Monday,Tue,18,Evening,Spring,Other,Fruit,Fruit,guacamole,Room Temperature,1,1.7,0.9933,0,0
+2019-03-11,2019,3,11,Monday,Thu,8,Morning,Spring,Union,Bakery & Desserts,Dessert/Pastries/Bagels,abp pastries,Fridge,1,2.5,1.2528,0,0
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,scrambled eggs,Fridge,1,4.5,1.7047,0,1
+2019-03-11,2019,3,11,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Protein,pork patty,Fridge,1,1.2,0.7885,0,0
+2019-03-13,2019,3,13,Wednesday,Thu,8,Morning,Spring,Union,Potatoes & Fries,Potatoes/Fries,chips,Room Temperature,0,0.9,0.6419,0,0
+2019-03-13,2019,3,13,Wednesday,Thu,15,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donuts,Fridge,0,11.79,2.5487,0,1
+2019-03-15,2019,3,15,Friday,Sat,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),parfaits,Fridge,0,1.2,0.7885,0,0
+2019-03-15,2019,3,15,Friday,Sat,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),salad,Fridge,0,0.5,0.4055,0,0
+2019-03-15,2019,3,15,Friday,Sat,8,Morning,Spring,Union,Fruit,Fruit,fruit,Fridge,0,0.4,0.3365,0,0
+2019-03-27,2019,3,27,Wednesday,Thu,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donuts,Fridge,0,7.63,2.1552,0,1
+2019-03-27,2019,3,27,Wednesday,Thu,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),sandwiches,Fridge,0,6.3,1.9879,0,1
+2019-03-31,2019,3,31,Sunday,Tue,14,Afternoon,Spring,Fulbright,Vegetables,Vegetables,green peas,Fridge,1,4.2,1.6487,0,1
+2019-04-01,2019,4,1,Monday,Tue,18,Evening,Spring,Other,Protein,Protein,chicken,Hot Line,1,5.2,1.8245,0,1
+2019-04-01,2019,4,1,Monday,Tue,14,Afternoon,Spring,Fulbright,Vegetables,Vegetables,turnips,Fridge,1,4.8,1.7579,0,1
+2019-04-01,2019,4,1,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Protein,eggs,Fridge,1,4.2,1.6487,0,1
+2019-04-01,2019,4,1,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Protein,pork,Fridge,1,1.1,0.7419,0,0
+2019-04-01,2019,4,1,Monday,Tue,14,Afternoon,Spring,Fulbright,Vegetables,Vegetables,carrots,Fridge,1,3.9,1.5892,0,0
+2019-04-01,2019,4,1,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Protein,chicken fried steak,Fridge,1,2.4,1.2238,0,0
+2019-04-01,2019,4,1,Monday,Tue,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"fruit, parfaits, sandwiches",Fridge,0,4.1,1.6292,0,1
+2019-04-02,2019,4,2,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),cantaloupe,Fridge,0,0.35,0.3001,0,0
+2019-04-02,2019,4,2,Tuesday,Wed,8,Morning,Spring,Other,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),fresh fruit,Fridge,0,0.55,0.4383,0,0
+2019-04-03,2019,4,3,Wednesday,Thu,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),salad,Fridge,0,0.55,0.4383,0,0
+2019-04-03,2019,4,3,Wednesday,Thu,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donuts,Fridge,0,6.9,2.0669,0,1
+2019-04-07,2019,4,7,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),granola bars from club red,Room Temperature,0,1.9,1.0647,0,0
+2019-04-07,2019,4,7,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),candy and sweets from club red,Room Temperature,0,4.2,1.6487,0,1
+2019-04-07,2019,4,7,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),snack foods from club red,Room Temperature,0,3.9,1.5892,0,0
+2019-04-07,2019,4,7,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),fruit,Fridge,0,2.9,1.361,0,0
+2019-04-07,2019,4,7,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),sandwiches,Fridge,0,6.3,1.9879,0,1
+2019-04-07,2019,4,7,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),salad,Fridge,0,5.0,1.7918,0,1
+2019-04-07,2019,4,7,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),wraps,Fridge,0,3.6,1.5261,0,0
+2019-04-07,2019,4,7,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),fruit,Fridge,0,1.8,1.0296,0,0
+2019-04-07,2019,4,7,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),yogurt parfait,Fridge,0,3.8,1.5686,0,0
+2019-04-08,2019,4,8,Monday,Tue,14,Afternoon,Spring,Brough,Grains & Bread,Grain (Rice/Bread),biscuits,Fridge,1,2.0,1.0986,0,0
+2019-04-08,2019,4,8,Monday,Tue,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"fruit, sandwiches, tuna salad, pie, cannoli",Fridge,0,9.2,2.3224,0,1
+2019-04-08,2019,4,8,Monday,Tue,14,Afternoon,Spring,Brough,Protein,Protein,fake bacon,Fridge,1,2.0,1.0986,0,0
+2019-04-08,2019,4,8,Monday,Tue,14,Afternoon,Spring,Brough,Vegetables,Vegetables,zucchini,Fridge,1,5.0,1.7918,0,1
+2019-04-08,2019,4,8,Monday,Tue,15,Afternoon,Spring,Union,Protein,Protein,roast beef,Fridge,1,0.9,0.6419,0,0
+2019-04-08,2019,4,8,Monday,Tue,15,Afternoon,Spring,Union,Grains & Bread,Grain (Rice/Bread),mac & cheese,Fridge,1,3.3,1.4586,0,0
+2019-04-08,2019,4,8,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,parmesan carrots,Fridge,1,3.5,1.5041,0,0
+2019-04-08,2019,4,8,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,zucchini,Fridge,1,5.2,1.8245,0,1
+2019-04-08,2019,4,8,Monday,Tue,15,Afternoon,Spring,Fulbright,Vegetables,Vegetables,butternut squash,Fridge,1,5.6,1.8871,0,1
+2019-04-08,2019,4,8,Monday,Tue,15,Afternoon,Spring,Fulbright,Potatoes & Fries,Potatoes/Fries,garlic mashed potatoes,Fridge,1,4.5,1.7047,0,1
+2019-04-08,2019,4,8,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Legumes (Beans/Nuts),green beans,Fridge,1,7.7,2.1633,0,1
+2019-04-08,2019,4,8,Monday,Tue,15,Afternoon,Spring,Fulbright,Protein,Legumes (Beans/Nuts),green beans,Fridge,1,2.0,1.0986,0,0
+2019-04-10,2019,4,10,Wednesday,Thu,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donuts,Fridge,0,5.2,1.8245,0,1
+2019-04-10,2019,4,10,Wednesday,Thu,15,Afternoon,Spring,Pomfret,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),wraps,Fridge,0,37.8,3.6584,1,1
+2019-04-10,2019,4,10,Wednesday,Thu,15,Afternoon,Spring,Pomfret,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),salads,Fridge,0,20.4,3.0634,1,1
+2019-04-10,2019,4,10,Wednesday,Thu,15,Afternoon,Spring,Pomfret,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),salad + yogurt,Fridge,0,8.05,2.2028,0,1
+2019-04-14,2019,4,14,Sunday,Mon,14,Afternoon,Spring,Union,Bakery & Desserts,Dessert/Pastries/Bagels,abp croissants cookie cinnamon,Room Temperature,1,1.0,0.6931,0,0
+2019-04-14,2019,4,14,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),sandwiches,Fridge,0,2.4,1.2238,0,0
+2019-04-14,2019,4,14,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),yogurt parfaits,Fridge,0,3.1,1.411,0,0
+2019-04-14,2019,4,14,Sunday,Mon,14,Afternoon,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),strawberries,Fridge,0,0.7,0.5306,0,0
+2019-04-15,2019,4,15,Monday,Tue,15,Afternoon,Spring,Union,Miscellaneous,Dairy (Milk/Cheese),yogurt,Fridge,1,5.7,1.9021,0,1
+2019-04-15,2019,4,15,Monday,Tue,14,Afternoon,Spring,Fulbright,Vegetables,Vegetables,steamed carrots,Fridge,1,3.3,1.4586,0,0
+2019-04-15,2019,4,15,Monday,Tue,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donut holes,Fridge,1,2.33,1.203,0,0
+2019-04-15,2019,4,15,Monday,Tue,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donuts,Fridge,1,2.0,1.0986,0,0
+2019-04-15,2019,4,15,Monday,Wed,8,Morning,Spring,Union,Grains & Bread,Grain (Rice/Bread),bread/pastries,Room Temperature,1,1.1,0.7419,0,0
+2019-04-15,2019,4,15,Monday,Tue,8,Morning,Spring,Union,Bakery & Desserts,Dessert/Pastries/Bagels,"muffins, pastries, breadsticks",Room Temperature,1,3.4,1.4816,0,0
+2019-04-15,2019,4,15,Monday,Tue,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"parfaits, strawberries, eggs",Fridge,0,8.8,2.2824,0,1
+2019-04-15,2019,4,15,Monday,Tue,15,Afternoon,Spring,Union,Vegetables,Vegetables,stuffed mushrooms,Fridge,1,3.5,1.5041,0,0
+2019-04-17,2019,4,17,Wednesday,Thu,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donuts,Fridge,0,10.0,2.3979,0,1
+2019-04-19,2019,4,19,Friday,Sat,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,pasteries,Fridge,0,7.0,2.0794,0,1
+2019-04-22,2019,4,22,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Protein,herb chicken with chimichirri,Fridge,1,3.5,1.5041,0,0
+2019-04-22,2019,4,22,Monday,Tue,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"parfait, fruit, hard boiled eggs, hummus",Fridge,0,12.8,2.6247,1,1
+2019-04-22,2019,4,22,Monday,Tue,14,Afternoon,Spring,Fulbright,Grains & Bread,Grain (Rice/Bread),tofu asian noodles,Hot Line,1,3.7,1.5476,0,0
+2019-04-22,2019,4,22,Monday,Tue,14,Afternoon,Spring,Brough,Protein,Protein,turkey sausage,Fridge,1,2.01,1.1019,0,0
+2019-04-22,2019,4,22,Monday,Tue,14,Afternoon,Spring,Fulbright,Protein,Legumes (Beans/Nuts),green beans,Hot Line,1,3.0,1.3863,0,0
+2019-04-22,2019,4,22,Monday,Tue,14,Afternoon,Spring,Fulbright,Vegetables,Vegetables,bok choy,Hot Line,1,5.1,1.8083,0,1
+2019-04-22,2019,4,22,Monday,Tue,14,Afternoon,Spring,Fulbright,Grains & Bread,Grain (Rice/Bread),summer pesto pasta,Fridge,1,3.1,1.411,0,0
+2019-04-23,2019,4,23,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),thai peanut chicken wrap,Fridge,0,1.0,0.6931,0,0
+2019-04-23,2019,4,23,Tuesday,Wed,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"hummus, cucumber, pretzel chips",Fridge,0,0.4,0.3365,0,0
+2019-04-24,2019,4,24,Wednesday,Thu,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donuts,Fridge,0,8.6,2.2618,0,1
+2019-04-26,2019,4,26,Friday,Sat,15,Afternoon,Spring,Pomfret,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),sandwiches,Fridge,0,12.6,2.6101,1,1
+2019-04-26,2019,4,26,Friday,Sat,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,deserts,Fridge,0,9.0,2.3026,0,1
+2019-04-29,2019,4,29,Monday,Tue,15,Afternoon,Spring,Union,Grains & Bread,Grain (Rice/Bread),pasta salad,Fridge,1,4.3,1.6677,0,1
+2019-04-29,2019,4,29,Monday,Tue,8,Morning,Spring,Union,Bakery & Desserts,Dessert/Pastries/Bagels,"pastries, bread sticks",Fridge,1,1.2,0.7885,0,0
+2019-04-29,2019,4,29,Monday,Tue,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"chicken wraps, chicken salad, sandwiches, yogurt, parfaits",Fridge,0,19.8,3.035,1,1
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Fruit,Fruit,fruit cups,Fridge,0,3.0,1.3863,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Fruit,Fruit,strawberries,Fridge,0,1.9,1.0647,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Fruit,Fruit,vanilla yogurt parfait,Fridge,0,3.7,1.5476,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),southwest chicken salad,Fridge,0,1.2,0.7885,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),sandwiches,Fridge,0,1.4,0.8755,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),chicken salad on 12 grain,Fridge,0,2.4,1.2238,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),ham and cheddar,Fridge,0,0.9,0.6419,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),turkey pepperjack sub,Fridge,0,1.9,1.0647,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),chipotle turkey avocado,Fridge,0,1.6,0.9555,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),burritos,Fridge,0,4.0,1.6094,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),wraps,Fridge,0,3.0,1.3863,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),strawberries,Fridge,0,1.1,0.7419,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),salad,Fridge,0,0.4,0.3365,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),wraps,Fridge,0,5.3,1.8405,0,1
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),grapes and cheddar,Fridge,0,1.1,0.7419,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Fruit,Fruit,strawberry,Fridge,0,1.2,0.7885,0,0
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),wraps,Fridge,0,6.0,1.9459,0,1
+2019-04-30,2019,4,30,Tuesday,Wed,9,Morning,Spring,Union,Fruit,Fruit,cantaloupe and pineapples,Fridge,0,1.2,0.7885,0,0
+2019-05-01,2019,5,1,Wednesday,Thu,14,Afternoon,Spring,Fulbright,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),salads,Fridge,0,9.6,2.3609,0,1
+2019-05-01,2019,5,1,Wednesday,Thu,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),caesar salad,Fridge,0,0.6,0.47,0,0
+2019-05-01,2019,5,1,Wednesday,Thu,14,Afternoon,Spring,Brough,Bakery & Desserts,Dessert/Pastries/Bagels,donuts,Fridge,0,3.75,1.5581,0,0
+2019-05-01,2019,5,1,Wednesday,Thu,8,Morning,Spring,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),avocado wrap,Fridge,0,2.2,1.1632,0,0
+2019-05-07,2019,5,7,Tuesday,Wed,17,Evening,Spring,Union,Fruit,Fruit,bananas,Room Temperature,0,11.2,2.5014,0,1
+2019-05-07,2019,5,7,Tuesday,Wed,17,Evening,Spring,Union,Fruit,Fruit,apples,Fridge,0,22.1,3.1398,1,1
+2019-05-07,2019,5,7,Tuesday,Wed,17,Evening,Spring,Union,Sauces & Soups,Soup/Sauce/Gravy,soup,Fridge,0,4.0,1.6094,0,0
+2019-05-07,2019,5,7,Tuesday,Wed,17,Evening,Spring,Union,Fruit,Fruit,oranges,Fridge,0,16.8,2.8792,1,1
+2019-05-07,2019,5,7,Tuesday,Wed,17,Evening,Spring,Union,Fruit,Fruit,strawberries,Fridge,0,9.3,2.3321,0,1
+2019-06-11,2019,6,11,Tuesday,Wed,10,Morning,Summer,Union,Fruit,Fruit,packages,Fridge,0,4.5,1.7047,0,1
+2019-06-13,2019,6,13,Thursday,Fri,10,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),pre-packaged chips,Room Temperature,0,0.69,0.5247,0,0
+2019-06-14,2019,6,14,Friday,Sat,12,Afternoon,Summer,Union,Miscellaneous,Dairy (Milk/Cheese),yogurt,Fridge,0,0.7,0.5306,0,0
+2019-06-19,2019,6,19,Wednesday,Thu,11,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),chips,Room Temperature,0,6.8,2.0541,0,1
+2019-06-19,2019,6,19,Wednesday,Thu,13,Afternoon,Summer,Fulbright,Protein,Protein,eggs( uncooked) 15 dozen=180 eggs,Freezer,0,22.5,3.157,1,1
+2019-06-19,2019,6,19,Wednesday,Thu,11,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),sald,Fridge,0,1.3,0.8329,0,0
+2019-06-24,2019,6,24,Monday,Tue,11,Morning,Summer,Union,Grains & Bread,Grain (Rice/Bread),sandwich,Fridge,0,0.5,0.4055,0,0
+2019-06-24,2019,6,24,Monday,Tue,11,Morning,Summer,Union,Protein,Protein,chicken salad,Fridge,0,1.2,0.7885,0,0
+2019-06-24,2019,6,24,Monday,Tue,11,Morning,Summer,Union,Grains & Bread,Grain (Rice/Bread),loaf of bread,Fridge,0,1.5,0.9163,0,0
+2019-06-24,2019,6,24,Monday,Tue,11,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),24 bottles of pepsi,Fridge,0,32.0,3.4965,1,1
+2019-06-24,2019,6,24,Monday,Tue,11,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),36 bottles of pepsi,Fridge,0,31.0,3.4657,1,1
+2019-06-24,2019,6,24,Monday,Tue,11,Morning,Summer,Union,Bakery & Desserts,Dessert/Pastries/Bagels,pastries,Fridge,1,1.7,0.9933,0,0
+2019-06-24,2019,6,24,Monday,Tue,11,Morning,Summer,Union,Miscellaneous,Dairy (Milk/Cheese),13 bottles of milk,Fridge,0,9.1,2.3125,0,1
+2019-06-24,2019,6,24,Monday,Tue,11,Morning,Summer,Union,Fruit,Fruit,yogurt cup,Fridge,0,1.0,0.6931,0,0
+2019-06-24,2019,6,24,Monday,Tue,11,Morning,Summer,Union,Vegetables,Vegetables,salad,Fridge,0,0.8,0.5878,0,0
+2019-06-24,2019,6,24,Monday,Tue,11,Morning,Summer,Union,Grains & Bread,Grain (Rice/Bread),bagels,Fridge,1,1.2,0.7885,0,0
+2019-06-24,2019,6,24,Monday,Tue,12,Afternoon,Summer,Union,Fruit,Fruit,fruit cups,Fridge,0,1.7,0.9933,0,0
+2019-06-24,2019,6,24,Monday,Tue,11,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"celery, nuts, eggs",Fridge,0,1.1,0.7419,0,0
+2019-06-24,2019,6,24,Monday,Tue,12,Afternoon,Summer,Union,Protein,Protein,breakfast sandwiches/wraps,Fridge,0,2.3,1.1939,0,0
+2019-06-24,2019,6,24,Monday,Tue,11,Morning,Summer,Union,Grains & Bread,Grain (Rice/Bread),assorted breads,Fridge,1,0.8,0.5878,0,0
+2019-06-24,2019,6,24,Monday,Tue,11,Morning,Summer,Union,Bakery & Desserts,Dessert/Pastries/Bagels,pie/cake,Fridge,0,0.7,0.5306,0,0
+2019-06-25,2019,6,25,Tuesday,Wed,11,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),wraps,Fridge,0,3.5,1.5041,0,0
+2019-06-25,2019,6,25,Tuesday,Wed,10,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),wraps,Fridge,0,6.9,2.0669,0,1
+2019-06-25,2019,6,25,Tuesday,Wed,10,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),snack boxes,Fridge,0,3.1,1.411,0,0
+2019-06-25,2019,6,25,Tuesday,Wed,11,Morning,Summer,Union,Fruit,Fruit,cut fruit,Fridge,0,6.0,1.9459,0,1
+2019-06-25,2019,6,25,Tuesday,Wed,11,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),wraps,Fridge,0,4.6,1.7228,0,1
+2019-06-25,2019,6,25,Tuesday,Wed,11,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),hand wrapped sandwich,Fridge,0,1.5,0.9163,0,0
+2019-06-25,2019,6,25,Tuesday,Wed,11,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),hand wrapped sandwich,Fridge,0,4.1,1.6292,0,1
+2019-06-26,2019,6,26,Wednesday,Thu,11,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),wraps,Fridge,0,1.8,1.0296,0,0
+2019-06-26,2019,6,26,Wednesday,Fri,15,Afternoon,Summer,Fulbright,Fruit,Fruit,3 snack boxes,Fridge,0,6.0,1.9459,0,1
+2019-06-26,2019,6,26,Wednesday,Thu,11,Morning,Summer,Union,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),sandwich,Fridge,0,1.1,0.7419,0,0
+2019-06-28,2019,6,28,Friday,Sat,22,Evening,Summer,Union,Bakery & Desserts,Dessert/Pastries/Bagels,pie/cake,Fridge,0,2.4,1.2238,0,0
+2019-06-28,2019,6,28,Friday,Sat,22,Evening,Summer,Union,Protein,Protein,sandwich/wraps,Fridge,0,2.6,1.2809,0,0
+2019-06-28,2019,6,28,Friday,Sat,22,Evening,Summer,Union,Fruit,Fruit,assorted berries,Fridge,0,5.1,1.8083,0,1
+2019-07-15,2019,7,15,Monday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain (Rice/Bread),biscuit,Fridge,1,1.6,0.9555,0,0
+2019-07-15,2019,7,15,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,pork egg roles,Fridge,1,2.5,1.2528,0,0
+2019-07-15,2019,7,15,Monday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain (Rice/Bread),bread,Fridge,1,2.5,1.2528,0,0
+2019-07-15,2019,7,15,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,esparagus,Fridge,1,2.8,1.335,0,0
+2019-07-15,2019,7,15,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,corn,Fridge,1,2.9,1.361,0,0
+2019-07-15,2019,7,15,Monday,Tue,13,Afternoon,Summer,Fulbright,Vegetables,Vegetables,broccoli,Fridge,1,2.6,1.2809,0,0
+2019-07-15,2019,7,15,Monday,Tue,13,Afternoon,Summer,Fulbright,Protein,Protein,pork,Fridge,1,2.8,1.335,0,0
+2019-07-22,2019,7,22,Monday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain (Rice/Bread),pasta bake,Fridge,1,5.9,1.9315,0,1
+2019-07-22,2019,7,22,Monday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain (Rice/Bread),pasta bake,Fridge,1,5.0,1.7918,0,1
+2019-07-22,2019,7,22,Monday,Tue,13,Afternoon,Summer,Fulbright,Grains & Bread,Grain (Rice/Bread),pasta bake,Fridge,1,6.1,1.9601,0,1
+2019-09-09,2019,9,9,Monday,Tue,15,Afternoon,Fall,Union,Potatoes & Fries,Potatoes/Fries,sweet potato,Hot Line,1,5.9,1.9315,0,1
+2019-09-09,2019,9,9,Monday,Tue,15,Afternoon,Fall,Union,Grains & Bread,Grain (Rice/Bread),wild steamed rice,Hot Line,1,10.2,2.4159,0,1
+2019-09-09,2019,9,9,Monday,Tue,15,Afternoon,Fall,Union,Protein,Protein,pulled pork,Fridge,1,11.6,2.5337,0,1
+2019-09-09,2019,9,9,Monday,Tue,15,Afternoon,Fall,Union,Bakery & Desserts,Desserts/Pastries/Bagels,cake,Fridge,1,1.2,0.7885,0,0
+2019-09-13,2019,9,13,Friday,Sat,14,Afternoon,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,"bagels, bread",Fridge,0,3.9,1.5892,0,0
+2019-09-16,2019,9,16,Monday,Tue,15,Afternoon,Fall,Union,Miscellaneous,Dairy (Milk/Cheese),spinach dip,Fridge,1,7.9,2.1861,0,1
+2019-09-16,2019,9,16,Monday,Tue,14,Afternoon,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,donuts,Fridge,1,1.9,1.0647,0,0
+2019-09-16,2019,9,16,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,corn,Fridge,1,0.9,0.6419,0,0
+2019-09-16,2019,9,16,Monday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain (Rice/Bread),lo mein noodles,Fridge,1,3.0,1.3863,0,0
+2019-09-16,2019,9,16,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,lemon herb cod,Fridge,1,2.9,1.361,0,0
+2019-09-16,2019,9,16,Monday,Tue,15,Afternoon,Fall,Union,Fruit,Fruit,fruit cup,Fridge,1,3.0,1.3863,0,0
+2019-09-20,2019,9,20,Friday,Sat,14,Afternoon,Fall,Brough,Grains & Bread,Grain (Rice/Bread),bread,Fridge,0,7.0,2.0794,0,1
+2019-09-23,2019,9,23,Monday,Tue,22,Evening,Fall,Fulbright,Vegetables,Vegetables,carrots,Fridge,1,2.5,1.2528,0,0
+2019-09-23,2019,9,23,Monday,Tue,14,Afternoon,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,donuts,Fridge,1,3.3,1.4586,0,0
+2019-09-23,2019,9,23,Monday,Tue,22,Evening,Fall,Fulbright,Protein,Legumes (Beans/Nuts),baked beans,Fridge,1,5.7,1.9021,0,1
+2019-09-23,2019,9,23,Monday,Tue,22,Evening,Fall,Fulbright,Protein,Protein,roast beef,Fridge,1,4.8,1.7579,0,1
+2019-09-23,2019,9,23,Monday,Tue,22,Evening,Fall,Fulbright,Potatoes & Fries,Potatoes/Fries,roasted potatoes,Fridge,1,1.8,1.0296,0,0
+2019-09-23,2019,9,23,Monday,Tue,14,Afternoon,Fall,Brough,Protein,Protein,char siu pork,Fridge,1,10.2,2.4159,0,1
+2019-09-30,2019,9,30,Monday,Tue,18,Evening,Fall,Fulbright,Grains & Bread,Grain (Rice/Bread),biscuits,Fridge,1,1.4,0.8755,0,0
+2019-09-30,2019,9,30,Monday,Tue,14,Afternoon,Fall,Brough,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),burrito,Fridge,1,3.9,1.5892,0,0
+2019-09-30,2019,9,30,Monday,Tue,14,Afternoon,Fall,Brough,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),dessert,Fridge,1,0.9,0.6419,0,0
+2019-09-30,2019,9,30,Monday,Tue,14,Afternoon,Fall,Brough,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),subs,Fridge,1,1.4,0.8755,0,0
+2019-09-30,2019,9,30,Monday,Tue,15,Afternoon,Fall,Brough,Protein,Protein,pork,Fridge,1,10.2,2.4159,0,1
+2019-09-30,2019,9,30,Monday,Tue,15,Afternoon,Fall,Union,Miscellaneous,Pinwheels,pinwheels,Fridge,1,1.2,0.7885,0,0
+2019-09-30,2019,9,30,Monday,Tue,18,Evening,Fall,Fulbright,Protein,Protein,eggs,Fridge,1,3.7,1.5476,0,0
+2019-09-30,2019,9,30,Monday,Tue,18,Evening,Fall,Fulbright,Vegetables,Vegetables,roasted vegetable medley,Fridge,1,1.9,1.0647,0,0
+2019-09-30,2019,9,30,Monday,Tue,18,Evening,Fall,Fulbright,Protein,Protein,sausage,Fridge,1,1.8,1.0296,0,0
+2019-10-04,2019,10,4,Friday,Sat,14,Afternoon,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,"bagels, donuts",Fridge,0,3.9,1.5892,0,0
+2019-10-07,2019,10,7,Monday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain (Rice/Bread),garlic bread,Fridge,1,2.5,1.2528,0,0
+2019-10-07,2019,10,7,Monday,Tue,14,Afternoon,Fall,Fulbright,Vegetables,Vegetables,broccoli,Fridge,1,3.4,1.4816,0,0
+2019-10-07,2019,10,7,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,ham,Fridge,1,2.0,1.0986,0,0
+2019-10-07,2019,10,7,Monday,Tue,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain (Rice/Bread),biscuits,Fridge,1,0.7,0.5306,0,0
+2019-10-07,2019,10,7,Monday,Tue,14,Afternoon,Fall,Fulbright,Protein,Protein,eggs,Fridge,1,2.8,1.335,0,0
+2019-10-07,2019,10,7,Monday,Wed,14,Afternoon,Fall,Pomfret,Protein,Legumes (Beans/Nuts),beans,Hot Line,1,4.8,1.7579,0,1
+2019-10-07,2019,10,7,Monday,Wed,14,Afternoon,Fall,Pomfret,Protein,Protein,tofu,Hot Line,1,0.7,0.5306,0,0
+2019-10-07,2019,10,7,Monday,Wed,14,Afternoon,Fall,Pomfret,Protein,Protein,chicken legs,Hot Line,1,1.1,0.7419,0,0
+2019-10-07,2019,10,7,Monday,Wed,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,carrot,Hot Line,1,2.3,1.1939,0,0
+2019-10-07,2019,10,7,Monday,Wed,14,Afternoon,Fall,Pomfret,Vegetables,Vegetables,corn,Hot Line,1,1.3,0.8329,0,0
+2019-10-11,2019,10,11,Friday,Sat,14,Afternoon,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,donuts,Fridge,0,6.6,2.0281,0,1
+2019-10-18,2019,10,18,Friday,Sat,14,Afternoon,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,donuts,Fridge,0,2.7,1.3083,0,0
+2019-10-18,2019,10,18,Friday,Sat,14,Afternoon,Fall,Brough,Grains & Bread,Grain (Rice/Bread),cinnamon toast crunch cereal (6 boxes),Fridge,0,5.6,1.8871,0,1
+2019-10-18,2019,10,18,Friday,Sat,14,Afternoon,Fall,Brough,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),"sandwiches, wraps, sausage biscuits, puddings/desserts",Fridge,0,5.1,1.8083,0,1
+2019-10-20,2019,10,20,Sunday,Thu,14,Afternoon,Fall,Fulbright,Potatoes & Fries,Potatoes/Fries,mashed potatoes,Fridge,1,3.7,1.5476,0,0
+2019-10-20,2019,10,20,Sunday,Thu,14,Afternoon,Fall,Fulbright,Protein,Protein,eggs,Fridge,1,4.9,1.775,0,1
+2019-10-25,2019,10,25,Friday,Sat,14,Afternoon,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,"veggie wraps, breakfast burritos",Fridge,0,9.7,2.3702,0,1
+2019-10-28,2019,10,28,Monday,Tue,22,Evening,Fall,Brough,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),sandwiches,Fridge,0,21.7,3.1224,1,1
+2019-10-28,2019,10,28,Monday,Tue,22,Evening,Fall,Brough,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),pepperoni and cheese,Fridge,0,1.3,0.8329,0,0
+2019-10-28,2019,10,28,Monday,Tue,22,Evening,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,donuts,Fridge,0,3.9,1.5892,0,0
+2019-10-28,2019,10,28,Monday,Tue,22,Evening,Fall,Brough,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),salads,Fridge,0,9.0,2.3026,0,1
+2019-10-28,2019,10,28,Monday,Tue,22,Evening,Fall,Brough,Pre-Packaged,Pre-Packaged Foods (Einsteins/ABP),fruit and yogurt,Fridge,0,5.9,1.9315,0,1
+2019-11-08,2019,11,8,Friday,Sat,14,Afternoon,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,donuts,Fridge,0,1.3,0.8329,0,0
+2019-11-10,2019,11,10,Sunday,Fri,11,Morning,Fall,Brough,Protein,Seafood (Fish/Crab/etc),fish,Fridge,1,6.9,2.0669,0,1
+2019-11-10,2019,11,10,Sunday,Fri,11,Morning,Fall,Brough,Protein,Protein,pork,Fridge,1,9.1,2.3125,0,1
+2019-11-13,2019,11,13,Wednesday,Fri,11,Morning,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,donuts,Fridge,0,5.1,1.8083,0,1
+2019-11-15,2019,11,15,Friday,Sat,14,Afternoon,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,"cinnamon rolls, doughnuts",Fridge,0,3.3,1.4586,0,0
+2019-11-18,2019,11,18,Monday,Thu,15,Afternoon,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,donuts,Fridge,0,2.2,1.1632,0,0
+2019-11-18,2019,11,18,Monday,Thu,15,Afternoon,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,donuts,Fridge,0,1.1,0.7419,0,0
+2019-11-22,2019,11,22,Friday,Sat,14,Afternoon,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,donuts,Fridge,0,2.7,1.3083,0,0
+2019-11-26,2019,11,26,Tuesday,Wed,14,Afternoon,Fall,Fulbright,Grains & Bread,Grain (Rice/Bread),bread,Fridge,0,0.7,0.5306,0,0
+2019-12-09,2019,12,9,Monday,Tue,14,Afternoon,Fall,Brough,Bakery & Desserts,Desserts/Pastries/Bagels,donuts,Fridge,0,5.67,1.8976,0,1
